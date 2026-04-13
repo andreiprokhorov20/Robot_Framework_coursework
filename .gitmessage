@@ -1,0 +1,26 @@
+# ШАБЛОН КОММИТОВ
+
+# ТИПЫ КОММИТОВ:
+
+#   feat      — новый тест или новая функциональность
+#   fix       — исправление сломанного теста или бага
+#   docs      — изменения в документации, README, тест-плане
+#   refactor  — улучшение кода без изменения логики тестов
+#   config    — настройки проекта (requirements.txt, .gitignore)
+#   report    — добавление или обновление отчётов тестирования
+#   chore     — прочее (переименование файлов, структура папок)
+
+
+# ПРИМЕРЫ готовых коммитов:
+
+#   feat: added smoke test for main page loading
+#   feat: added successful authorization test
+#   feat: added negative test for incorrect password
+#   feat: added navigation tests for site sections
+#   fix: fixed xpath selector for login button
+#   fix: fixed page load timeout
+#   docs: created test plan
+#   docs: updated README with test run instructions
+#   refactor: moved common keywords to resources/common.robot
+#   config: added requirements.txt
+#   report: added html test results report
