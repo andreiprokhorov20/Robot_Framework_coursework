@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.12.6 on win32)" generated="2026-05-15T15:27:02.978895" rpa="false" schemaversion="5">
+<suite id="s1" name="Smoke Test" source="C:\Users\Admin\Robot_Framework_coursework\tests\smoke_test.robot">
+<kw name="New Browser" owner="Browser" type="SETUP">
+<msg time="2026-05-15T15:27:03.264643" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\Admin\\Robot_Framework_coursework\\results\\browser\\traces\\temp\\49ef6998-abca-4655-8d09-018e1273d3e4"}</msg>
+<msg time="2026-05-15T15:27:03.290775" level="INFO">Starting Browser process C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:60918</msg>
+<msg time="2026-05-15T15:27:09.197233" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\Admin\\Robot_Framework_coursework\\results\\browser\\traces\\temp\\49ef6998-abca-4655-8d09-018e1273d3e4"}</msg>
+<arg>${BROWSER}</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-05-15T15:27:03.262732" elapsed="5.934501"/>
+</kw>
+<test id="s1-t1" name="Тест 1 - Главная страница открывается" line="29">
+<kw name="New Page" owner="Browser">
+<msg time="2026-05-15T15:27:10.145365" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100</msg>
+<msg time="2026-05-15T15:27:10.145365" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-05-15T15:27:09.242972" elapsed="0.902393"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-05-15T15:27:10.183620" level="INFO">Waited for Element with selector css=.navbar-brand at state visible</msg>
+<arg>css=.navbar-brand</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-05-15T15:27:10.145365" elapsed="0.038255"/>
+</kw>
+<kw name="Get Title" owner="Browser">
+<msg time="2026-05-15T15:27:10.189564" level="INFO">Title: 'Conduit'</msg>
+<arg>==</arg>
+<arg>Conduit</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the title of the current page.</doc>
+<status status="PASS" start="2026-05-15T15:27:10.183620" elapsed="0.006945"/>
+</kw>
+<msg time="2026-05-15T15:27:10.209420" level="INFO">Switching context to context=24af533f-70d6-4feb-9bf7-00f7dd406f9c in CURRENT</msg>
+<msg time="2026-05-15T15:27:10.217230" level="INFO">Successfully changed active context: context=24af533f-70d6-4feb-9bf7-00f7dd406f9c</msg>
+<msg time="2026-05-15T15:27:10.231896" level="INFO">Successfully closed Context</msg>
+<doc>Проверяем что сайт доступен и заголовок правильный</doc>
+<status status="PASS" start="2026-05-15T15:27:09.197233" elapsed="0.993332"/>
+</test>
+<test id="s1-t2" name="Тест 2 - На главной есть кнопки входа и регистрации" line="38">
+<kw name="New Page" owner="Browser">
+<msg time="2026-05-15T15:27:11.048890" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100</msg>
+<msg time="2026-05-15T15:27:11.048890" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-05-15T15:27:10.243856" elapsed="0.806259"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-05-15T15:27:11.078878" level="INFO">Waited for Element with selector text=Sign in at state visible</msg>
+<arg>text=Sign in</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-05-15T15:27:11.050115" elapsed="0.028763"/>
+</kw>
+<kw name="Get Element" owner="Browser">
+<msg time="2026-05-15T15:27:11.087687" level="INFO">Locator found successfully.</msg>
+<arg>text=Sign in</arg>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns a reference to a Playwright [https://playwright.dev/docs/api/class-locator|Locator].</doc>
+<status status="PASS" start="2026-05-15T15:27:11.078878" elapsed="0.008809"/>
+</kw>
+<kw name="Get Element" owner="Browser">
+<msg time="2026-05-15T15:27:11.092175" level="INFO">Locator found successfully.</msg>
+<arg>text=Sign up</arg>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns a reference to a Playwright [https://playwright.dev/docs/api/class-locator|Locator].</doc>
+<status status="PASS" start="2026-05-15T15:27:11.087687" elapsed="0.004488"/>
+</kw>
+<msg time="2026-05-15T15:27:11.106410" level="INFO">Switching context to context=e8aac021-b181-4763-aca4-a90e3ea180fd in CURRENT</msg>
+<msg time="2026-05-15T15:27:11.110410" level="INFO">Successfully changed active context: context=e8aac021-b181-4763-aca4-a90e3ea180fd</msg>
+<msg time="2026-05-15T15:27:11.121227" level="INFO">Successfully closed Context</msg>
+<doc>Проверяем что навигация отображается корректно</doc>
+<status status="PASS" start="2026-05-15T15:27:10.233254" elapsed="0.858921"/>
+</test>
+<kw name="Close Browser" owner="Browser" type="TEARDOWN">
+<msg time="2026-05-15T15:27:11.299967" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-15T15:27:11.122225" elapsed="0.178262"/>
+</kw>
+<status status="PASS" start="2026-05-15T15:27:02.980494" elapsed="8.319993"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Smoke Test" id="s1" pass="2" fail="0" skip="0">Smoke Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
