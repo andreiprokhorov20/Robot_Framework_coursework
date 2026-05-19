@@ -54,3 +54,14 @@ ${VALID_PASSWORD}    Password123
     Fill Login Form       ${VALID_EMAIL}    ${EMPTY}
     Submit Login Form
     User Should See Error Message
+
+Тест 7 - Логин с несуществующим email
+    [Documentation]
+    ...    Preconditions: сайт открыт, страница логина доступна
+    ...    Test Data: Email: nonexistent@example.com Password: Password123
+    ...    Expected Result: отображается сообщение об ошибке
+
+    Open Login Page
+    Fill Login Form       nonexistent@example.com    ${VALID_PASSWORD}
+    Submit Login Form
+    User Should See Error Message
