@@ -25,12 +25,6 @@ Open Registration Page
     New Page    ${BASE_URL}/register
     Wait For Elements State    css=.auth-page    visible    timeout=${TIMEOUT}
 
-Fill Registration Form
-    [Documentation]    Заполнить форму регистрации
-    [Arguments]        ${username}    ${email}    ${password}
-    Fill Text    css=input[type="text"]        ${username}
-    Fill Text    css=input[type="email"]       ${email}
-    Fill Text    css=input[type="password"]    ${password}
 
 Submit Registration Form
     [Documentation]    Нажать кнопку Sign up
@@ -44,11 +38,31 @@ User Should Be Logged In
     ...    css=a[href*="/@"]    visible    timeout=${TIMEOUT}
 
 User Should See Error Message
-    [Documentation]    Проверить что появилось сообщение об ошибке
+    [Documentation]    Проверить, что появилось сообщение об ошибке
     Wait For Elements State
     ...    css=.error-messages    visible    timeout=${TIMEOUT}
 
 User Should Be On Page
-    [Documentation]    Проверить что URL содержит нужную часть
+    [Documentation]    Проверить, что URL содержит нужную часть
     [Arguments]        ${expected_url_part}
     Get Url    contains    ${expected_url_part}
+
+
+#REGISTRATION
+
+Fill Registration Form
+    [Documentation]    Заполнить форму регистрации
+    [Arguments]        ${username}    ${email}    ${password}
+    Fill Text    css=input[placeholder="Username"]    ${username}
+    Fill Text    css=input[type="email"]              ${email}
+    Fill Text    css=input[type="password"]           ${password}
+
+User Should Be Registered And Logged In
+    [Documentation]    После регистрации появляется ссылка на профиль
+    Wait For Elements State
+    ...    css=a[href*="/@"]    visible    timeout=${TIMEOUT}
+
+Registration Error Should Be Visible
+    [Documentation]    Проверить, что появилось сообщение об ошибке
+    Wait For Elements State
+    ...    css=ul.error-messages    visible    timeout=${TIMEOUT}
