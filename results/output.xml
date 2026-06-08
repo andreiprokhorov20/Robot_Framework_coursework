@@ -1,82 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.4.2 (Python 3.12.6 on win32)" generated="2026-06-08T02:41:26.615453" rpa="false" schemaversion="5">
-<suite id="s1" name="Profile Test" source="C:\Users\Admin\Robot_Framework_coursework\tests\profile_test.robot">
+<robot generator="Robot 7.4.2 (Python 3.12.6 on win32)" generated="2026-06-08T11:13:16.486352" rpa="false" schemaversion="5">
+<suite id="s1" name="Article Test" source="C:\Users\Admin\Robot_Framework_coursework\tests\article_test.robot">
 <kw name="Run Keywords" owner="BuiltIn" type="SETUP">
 <kw name="New Browser" owner="Browser">
-<msg time="2026-06-08T02:41:26.921843" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\Admin\\Robot_Framework_coursework\\results\\browser\\traces\\temp\\507aac82-f40d-409e-b0ee-99a32adb8520"}</msg>
-<msg time="2026-06-08T02:41:26.956298" level="INFO">Starting Browser process C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:59508</msg>
-<msg time="2026-06-08T02:41:28.294131" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\Admin\\Robot_Framework_coursework\\results\\browser\\traces\\temp\\507aac82-f40d-409e-b0ee-99a32adb8520"}</msg>
+<msg time="2026-06-08T11:13:16.787758" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\Admin\\Robot_Framework_coursework\\results\\browser\\traces\\temp\\c598452f-e806-4407-be63-eeed4773ad8b"}</msg>
+<msg time="2026-06-08T11:13:16.818462" level="INFO">Starting Browser process C:\Users\Admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:50519</msg>
+<msg time="2026-06-08T11:13:18.062342" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\Admin\\Robot_Framework_coursework\\results\\browser\\traces\\temp\\c598452f-e806-4407-be63-eeed4773ad8b"}</msg>
 <arg>${BROWSER}</arg>
 <arg>headless=False</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Create a new playwright Browser with specified options.</doc>
-<status status="PASS" start="2026-06-08T02:41:26.920833" elapsed="1.373298"/>
+<status status="PASS" start="2026-06-08T11:13:16.787758" elapsed="1.274584"/>
 </kw>
 <kw name="Login As Test User" owner="keywords">
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:41:29.296673" level="INFO">Slept 1 second.</msg>
+<msg time="2026-06-08T11:13:19.064733" level="INFO">Slept 1 second.</msg>
 <arg>1s</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:41:28.296128" elapsed="1.000545"/>
+<status status="PASS" start="2026-06-08T11:13:18.064356" elapsed="1.000377"/>
 </kw>
 <kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:41:30.229419" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/login</msg>
-<msg time="2026-06-08T02:41:30.229948" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<msg time="2026-06-08T11:13:19.935477" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/login</msg>
+<msg time="2026-06-08T11:13:19.935477" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
 <arg>${BASE_URL}/login</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:41:29.296673" elapsed="0.933275"/>
+<status status="PASS" start="2026-06-08T11:13:19.064733" elapsed="0.871405"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:30.265215" level="INFO">Waited for Element with selector css=.auth-page at state visible</msg>
+<msg time="2026-06-08T11:13:19.974424" level="INFO">Waited for Element with selector css=.auth-page at state visible</msg>
 <arg>css=.auth-page</arg>
 <arg>visible</arg>
 <arg>timeout=${TIMEOUT}</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:30.229948" elapsed="0.035267"/>
+<status status="PASS" start="2026-06-08T11:13:19.936138" elapsed="0.038286"/>
 </kw>
 <kw name="Fill Text" owner="Browser">
-<msg time="2026-06-08T02:41:30.265215" level="INFO">Fills the text 'test@example.com' in the given field.</msg>
+<msg time="2026-06-08T11:13:19.975424" level="INFO">Fills the text 'test@example.com' in the given field.</msg>
 <arg>css=input[type="email"]</arg>
 <arg>${TEST_EMAIL}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:30.265215" elapsed="0.009340"/>
+<status status="PASS" start="2026-06-08T11:13:19.975424" elapsed="0.024271"/>
 </kw>
 <kw name="Fill Text" owner="Browser">
-<msg time="2026-06-08T02:41:30.274555" level="INFO">Fills the text 'Password123' in the given field.</msg>
+<msg time="2026-06-08T11:13:20.000809" level="INFO">Fills the text 'Password123' in the given field.</msg>
 <arg>css=input[type="password"]</arg>
 <arg>${TEST_PASSWORD}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:30.274555" elapsed="0.019638"/>
+<status status="PASS" start="2026-06-08T11:13:19.999695" elapsed="0.017062"/>
 </kw>
 <kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:41:30.296736" level="INFO">Clicks the element 'css=button[type="submit"]'.</msg>
+<msg time="2026-06-08T11:13:20.017804" level="INFO">Clicks the element 'css=button[type="submit"]'.</msg>
 <arg>css=button[type="submit"]</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:30.294193" elapsed="0.068861"/>
+<status status="PASS" start="2026-06-08T11:13:20.017284" elapsed="0.066214"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:30.710726" level="INFO">Waited for Element with selector css=a[href*="/@"] at state visible</msg>
+<msg time="2026-06-08T11:13:20.933647" level="INFO">Waited for Element with selector css=a[href*="/@"] at state visible</msg>
 <arg>css=a[href*="/@"]</arg>
 <arg>visible</arg>
 <arg>timeout=${TIMEOUT}</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:30.363577" elapsed="0.347149"/>
+<status status="PASS" start="2026-06-08T11:13:20.083498" elapsed="0.850149"/>
 </kw>
 <doc>Actor: авторизованный пользователь</doc>
-<status status="PASS" start="2026-06-08T02:41:28.294131" elapsed="2.416595"/>
+<status status="PASS" start="2026-06-08T11:13:18.062342" elapsed="2.872308"/>
 </kw>
 <arg>New Browser</arg>
 <arg>${BROWSER}</arg>
@@ -84,414 +84,467 @@
 <arg>AND</arg>
 <arg>Login As Test User</arg>
 <doc>Executes all the given keywords in a sequence.</doc>
-<status status="PASS" start="2026-06-08T02:41:26.920833" elapsed="3.789893"/>
+<status status="PASS" start="2026-06-08T11:13:16.786631" elapsed="4.148019"/>
 </kw>
-<test id="s1-t1" name="Тест 20 - Открытие страницы настроек профиля" line="16">
-<kw name="Open Settings Page" owner="keywords">
+<test id="s1-t1" name="Тест 12 - Успешное создание статьи" line="20">
+<kw name="Open New Article Page" owner="keywords" type="SETUP">
 <kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:41:31.006900" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/settings</msg>
-<arg>${BASE_URL}/settings</arg>
+<msg time="2026-06-08T11:13:21.245566" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/editor</msg>
+<arg>${BASE_URL}/editor</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:41:30.721064" elapsed="0.285836"/>
+<status status="PASS" start="2026-06-08T11:13:20.941725" elapsed="0.303841"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:31.240628" level="INFO">Waited for Element with selector css=.settings-page at state visible</msg>
-<arg>css=.settings-page</arg>
+<msg time="2026-06-08T11:13:21.477814" level="INFO">Waited for Element with selector css=input[placeholder="Article Title"] at state visible</msg>
+<arg>css=input[placeholder="Article Title"]</arg>
 <arg>visible</arg>
 <arg>timeout=${TIMEOUT}</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:31.006900" elapsed="0.233728"/>
+<status status="PASS" start="2026-06-08T11:13:21.245566" elapsed="0.232248"/>
 </kw>
-<doc>Task: Открыть страницу настроек профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:30.719975" elapsed="0.520653"/>
+<doc>Task: Открыть страницу создания статьи</doc>
+<status status="PASS" start="2026-06-08T11:13:20.941725" elapsed="0.536089"/>
 </kw>
+<kw name="Fill Article Form" owner="keywords">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:21.484750" level="INFO">Fills the text 'Test Article Title' in the given field.</msg>
+<arg>css=input[placeholder="Article Title"]</arg>
+<arg>${title}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:21.477814" elapsed="0.021691"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:21.500983" level="INFO">Fills the text 'Test article description' in the given field.</msg>
+<arg>css=input[placeholder="What's this article about?"]</arg>
+<arg>${description}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:21.499505" elapsed="0.014264"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:21.515241" level="INFO">Fills the text 'This is the body of the test article' in the given field.</msg>
+<arg>css=textarea[placeholder="Write your article (in markdown)"]</arg>
+<arg>${body}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:21.513769" elapsed="0.011904"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:21.527055" level="INFO">Fills the text 'testtag' in the given field.</msg>
+<arg>css=input[placeholder="Enter tags"]</arg>
+<arg>${tags}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:21.525673" elapsed="0.011736"/>
+</kw>
+<kw name="Keyboard Key" owner="Browser">
+<arg>press</arg>
+<arg>Enter</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Press a keyboard key on the virtual keyboard or set a key up or down.</doc>
+<status status="PASS" start="2026-06-08T11:13:21.537409" elapsed="0.008604"/>
+</kw>
+<arg>${ARTICLE_TITLE}</arg>
+<arg>${ARTICLE_DESC}</arg>
+<arg>${ARTICLE_BODY}</arg>
+<arg>${ARTICLE_TAGS}</arg>
+<doc>Task: Заполнить форму создания статьи</doc>
+<status status="PASS" start="2026-06-08T11:13:21.477814" elapsed="0.068199"/>
+</kw>
+<kw name="Publish Article" owner="keywords">
+<kw name="Click" owner="Browser">
+<msg time="2026-06-08T11:13:21.547015" level="INFO">Clicks the element 'css=button[type="button"]'.</msg>
+<arg>css=button[type="button"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:21.547015" elapsed="0.040044"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-08T11:13:23.587579" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-08T11:13:21.587059" elapsed="2.000520"/>
+</kw>
+<doc>Task: Опубликовать статью</doc>
+<status status="PASS" start="2026-06-08T11:13:21.547015" elapsed="2.040564"/>
+</kw>
+<kw name="Article Should Be Published" owner="keywords">
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:31.247657" level="INFO">Waited for Element with selector css=h1.text-xs-center at state visible</msg>
-<arg>css=h1.text-xs-center</arg>
+<msg time="2026-06-08T11:13:23.596424" level="INFO">Waited for Element with selector css=.article-page at state visible</msg>
+<arg>css=.article-page</arg>
 <arg>visible</arg>
 <arg>timeout=${TIMEOUT}</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:31.240628" elapsed="0.007029"/>
+<status status="PASS" start="2026-06-08T11:13:23.587579" elapsed="0.008845"/>
 </kw>
-<kw name="Get Text" owner="Browser">
-<msg time="2026-06-08T02:41:31.276292" level="INFO">Text: 'Your Settings'</msg>
-<arg>css=h1.text-xs-center</arg>
-<arg>==</arg>
-<arg>Your Settings</arg>
+<doc>Question: статья успешно опубликована?</doc>
+<status status="PASS" start="2026-06-08T11:13:23.587579" elapsed="0.008845"/>
+</kw>
+<msg time="2026-06-08T11:13:23.607399" level="INFO">Closing current active page.</msg>
+<msg time="2026-06-08T11:13:23.625469" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
+<doc>Preconditions: пользователь авторизован в системе
+Test Data: Title: Test Article Title, Description: Test article description
+Body: This is the body of the test article, Tags: testtag
+Expected Result: статья создана, открылась страница статьи</doc>
+<status status="PASS" start="2026-06-08T11:13:20.934650" elapsed="2.662775"/>
+</test>
+<test id="s1-t2" name="Тест 13 - Созданная статья появляется в ленте" line="36">
+<kw name="Open New Article Page" owner="keywords" type="SETUP">
+<kw name="New Page" owner="Browser">
+<msg time="2026-06-08T11:13:23.910110" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/editor</msg>
+<arg>${BASE_URL}/editor</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-06-08T11:13:23.636449" elapsed="0.273661"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-06-08T11:13:24.044222" level="INFO">Waited for Element with selector css=input[placeholder="Article Title"] at state visible</msg>
+<arg>css=input[placeholder="Article Title"]</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-06-08T11:13:23.910110" elapsed="0.134112"/>
+</kw>
+<doc>Task: Открыть страницу создания статьи</doc>
+<status status="PASS" start="2026-06-08T11:13:23.635899" elapsed="0.408323"/>
+</kw>
+<kw name="Fill Article Form" owner="keywords">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:24.045451" level="INFO">Fills the text 'Feed Test Article' in the given field.</msg>
+<arg>css=input[placeholder="Article Title"]</arg>
+<arg>${title}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:24.045451" elapsed="0.012173"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:24.058390" level="INFO">Fills the text 'Feed test description' in the given field.</msg>
+<arg>css=input[placeholder="What's this article about?"]</arg>
+<arg>${description}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:24.057624" elapsed="0.013936"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:24.072562" level="INFO">Fills the text 'Feed test body' in the given field.</msg>
+<arg>css=textarea[placeholder="Write your article (in markdown)"]</arg>
+<arg>${body}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:24.071560" elapsed="0.014785"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:24.086345" level="INFO">Fills the text 'feedtag' in the given field.</msg>
+<arg>css=input[placeholder="Enter tags"]</arg>
+<arg>${tags}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:24.086345" elapsed="0.016276"/>
+</kw>
+<kw name="Keyboard Key" owner="Browser">
+<arg>press</arg>
+<arg>Enter</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Press a keyboard key on the virtual keyboard or set a key up or down.</doc>
+<status status="PASS" start="2026-06-08T11:13:24.102621" elapsed="0.009560"/>
+</kw>
+<arg>Feed Test Article</arg>
+<arg>Feed test description</arg>
+<arg>Feed test body</arg>
+<arg>feedtag</arg>
+<doc>Task: Заполнить форму создания статьи</doc>
+<status status="PASS" start="2026-06-08T11:13:24.045451" elapsed="0.066730"/>
+</kw>
+<kw name="Publish Article" owner="keywords">
+<kw name="Click" owner="Browser">
+<msg time="2026-06-08T11:13:24.113482" level="INFO">Clicks the element 'css=button[type="button"]'.</msg>
+<arg>css=button[type="button"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:24.113482" elapsed="0.040552"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-08T11:13:26.154364" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-08T11:13:24.154034" elapsed="2.000330"/>
+</kw>
+<doc>Task: Опубликовать статью</doc>
+<status status="PASS" start="2026-06-08T11:13:24.112181" elapsed="2.042183"/>
+</kw>
+<kw name="Article Should Appear In Feed" owner="keywords">
+<kw name="Go To" owner="Browser">
+<msg time="2026-06-08T11:13:26.361473" level="INFO">Successfully opened URL http://localhost:4100</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Navigates to the given ``url``.</doc>
+<status status="PASS" start="2026-06-08T11:13:26.154364" elapsed="0.208110"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-06-08T11:13:26.473371" level="INFO">Waited for Element with selector css=.article-preview at state visible</msg>
+<arg>css=.article-preview</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-06-08T11:13:26.362474" elapsed="0.110897"/>
+</kw>
+<doc>Question: статья отображается в ленте?</doc>
+<status status="PASS" start="2026-06-08T11:13:26.154364" elapsed="0.319007"/>
+</kw>
+<msg time="2026-06-08T11:13:26.481866" level="INFO">Closing current active page.</msg>
+<msg time="2026-06-08T11:13:26.494995" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
+<doc>Preconditions: статья Test Article Title уже создана
+Test Data: нет
+Expected Result: статья отображается в Global Feed на главной странице</doc>
+<status status="PASS" start="2026-06-08T11:13:23.625469" elapsed="2.847902"/>
+</test>
+<test id="s1-t3" name="Тест 14 - Создание статьи с пустым заголовком" line="51">
+<kw name="Open New Article Page" owner="keywords" type="SETUP">
+<kw name="New Page" owner="Browser">
+<msg time="2026-06-08T11:13:26.793288" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/editor</msg>
+<arg>${BASE_URL}/editor</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-06-08T11:13:26.504308" elapsed="0.288980"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-06-08T11:13:26.911818" level="INFO">Waited for Element with selector css=input[placeholder="Article Title"] at state visible</msg>
+<arg>css=input[placeholder="Article Title"]</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-06-08T11:13:26.794450" elapsed="0.118380"/>
+</kw>
+<doc>Task: Открыть страницу создания статьи</doc>
+<status status="PASS" start="2026-06-08T11:13:26.504308" elapsed="0.408522"/>
+</kw>
+<kw name="Fill Article Form" owner="keywords">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:26.914836" level="INFO">Fills the text '' in the given field.</msg>
+<arg>css=input[placeholder="Article Title"]</arg>
+<arg>${title}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:26.913827" elapsed="0.013678"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:26.929309" level="INFO">Fills the text 'Test article description' in the given field.</msg>
+<arg>css=input[placeholder="What's this article about?"]</arg>
+<arg>${description}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:26.927505" elapsed="0.011981"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:26.940957" level="INFO">Fills the text 'This is the body of the test article' in the given field.</msg>
+<arg>css=textarea[placeholder="Write your article (in markdown)"]</arg>
+<arg>${body}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:26.939486" elapsed="0.003089"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:26.954235" level="INFO">Fills the text 'testtag' in the given field.</msg>
+<arg>css=input[placeholder="Enter tags"]</arg>
+<arg>${tags}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:26.942575" elapsed="0.022955"/>
+</kw>
+<kw name="Keyboard Key" owner="Browser">
+<arg>press</arg>
+<arg>Enter</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Press a keyboard key on the virtual keyboard or set a key up or down.</doc>
+<status status="PASS" start="2026-06-08T11:13:26.965530" elapsed="0.006465"/>
+</kw>
+<arg>${EMPTY}</arg>
+<arg>${ARTICLE_DESC}</arg>
+<arg>${ARTICLE_BODY}</arg>
+<arg>${ARTICLE_TAGS}</arg>
+<doc>Task: Заполнить форму создания статьи</doc>
+<status status="PASS" start="2026-06-08T11:13:26.912830" elapsed="0.059165"/>
+</kw>
+<kw name="Publish Article" owner="keywords">
+<kw name="Click" owner="Browser">
+<msg time="2026-06-08T11:13:26.972995" level="INFO">Clicks the element 'css=button[type="button"]'.</msg>
+<arg>css=button[type="button"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:26.971995" elapsed="0.048356"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-08T11:13:29.021036" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-08T11:13:27.020351" elapsed="2.000685"/>
+</kw>
+<doc>Task: Опубликовать статью</doc>
+<status status="PASS" start="2026-06-08T11:13:26.971995" elapsed="2.049041"/>
+</kw>
+<kw name="Get Url" owner="Browser">
+<arg>contains</arg>
+<arg>/editor</arg>
 <tag>Assertion</tag>
 <tag>Getter</tag>
 <tag>PageContent</tag>
-<doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:31.248653" elapsed="0.027639"/>
+<doc>Returns the current URL.</doc>
+<status status="PASS" start="2026-06-08T11:13:29.021036" elapsed="0.000000"/>
 </kw>
-<msg time="2026-06-08T02:41:31.284684" level="INFO">Closing current active page.</msg>
-<msg time="2026-06-08T02:41:31.301201" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
+<msg time="2026-06-08T11:13:29.021036" level="INFO">Closing current active page.</msg>
+<msg time="2026-06-08T11:13:29.046938" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
 <doc>Preconditions: пользователь авторизован
-Test Data: нет
-Expected Result: страница /settings открывается,
-отображается заголовок Your Settings</doc>
-<status status="PASS" start="2026-06-08T02:41:30.710726" elapsed="0.565566"/>
+Test Data: Title: пусто, остальные поля заполнены
+Expected Result: статья не создана, остаёмся на странице редактора</doc>
+<status status="PASS" start="2026-06-08T11:13:26.496301" elapsed="2.524735"/>
 </test>
-<test id="s1-t2" name="Тест 21 - Изменение bio в настройках профиля" line="28">
-<kw name="Open Settings Page" owner="keywords">
+<test id="s1-t4" name="Тест 15 - Создание статьи с пустым телом" line="66">
+<kw name="Open New Article Page" owner="keywords" type="SETUP">
 <kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:41:31.618469" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/settings</msg>
-<arg>${BASE_URL}/settings</arg>
+<msg time="2026-06-08T11:13:29.323386" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/editor</msg>
+<arg>${BASE_URL}/editor</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:41:31.310207" elapsed="0.308262"/>
+<status status="PASS" start="2026-06-08T11:13:29.055572" elapsed="0.267814"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:31.741821" level="INFO">Waited for Element with selector css=.settings-page at state visible</msg>
-<arg>css=.settings-page</arg>
+<msg time="2026-06-08T11:13:29.445971" level="INFO">Waited for Element with selector css=input[placeholder="Article Title"] at state visible</msg>
+<arg>css=input[placeholder="Article Title"]</arg>
 <arg>visible</arg>
 <arg>timeout=${TIMEOUT}</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:31.618469" elapsed="0.123352"/>
+<status status="PASS" start="2026-06-08T11:13:29.324663" elapsed="0.122306"/>
 </kw>
-<doc>Task: Открыть страницу настроек профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:31.309208" elapsed="0.432613"/>
+<doc>Task: Открыть страницу создания статьи</doc>
+<status status="PASS" start="2026-06-08T11:13:29.054108" elapsed="0.392861"/>
 </kw>
-<kw name="Update Profile Field" owner="keywords">
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:41:31.743053" level="INFO">Clicks the element 'css=textarea[placeholder="Short bio about you"]'.</msg>
-<arg>${selector}</arg>
+<kw name="Fill Article Form" owner="keywords">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:29.447983" level="INFO">Fills the text 'Test Article Title Empty Body' in the given field.</msg>
+<arg>css=input[placeholder="Article Title"]</arg>
+<arg>${title}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:31.743053" elapsed="0.024597"/>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:29.447983" elapsed="0.014205"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:29.462188" level="INFO">Fills the text 'Test article description' in the given field.</msg>
+<arg>css=input[placeholder="What's this article about?"]</arg>
+<arg>${description}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:29.462188" elapsed="0.012482"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:29.475114" level="INFO">Fills the text '' in the given field.</msg>
+<arg>css=textarea[placeholder="Write your article (in markdown)"]</arg>
+<arg>${body}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:29.475114" elapsed="0.005821"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:29.485766" level="INFO">Fills the text 'testtag' in the given field.</msg>
+<arg>css=input[placeholder="Enter tags"]</arg>
+<arg>${tags}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:29.480935" elapsed="0.014973"/>
 </kw>
 <kw name="Keyboard Key" owner="Browser">
 <arg>press</arg>
-<arg>Control+a</arg>
+<arg>Enter</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Press a keyboard key on the virtual keyboard or set a key up or down.</doc>
-<status status="PASS" start="2026-06-08T02:41:31.768914" elapsed="0.004927"/>
+<status status="PASS" start="2026-06-08T11:13:29.495908" elapsed="0.006417"/>
 </kw>
-<kw name="Keyboard Input" owner="Browser">
-<arg>type</arg>
-<arg>${value}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Input text into page with virtual keyboard.</doc>
-<status status="PASS" start="2026-06-08T02:41:31.774839" elapsed="0.046803"/>
+<arg>${ARTICLE_TITLE} Empty Body</arg>
+<arg>${ARTICLE_DESC}</arg>
+<arg>${EMPTY}</arg>
+<arg>${ARTICLE_TAGS}</arg>
+<doc>Task: Заполнить форму создания статьи</doc>
+<status status="PASS" start="2026-06-08T11:13:29.446969" elapsed="0.055356"/>
 </kw>
-<arg>css=textarea[placeholder="Short bio about you"]</arg>
-<arg>Automated test bio</arg>
-<doc>Task: Обновить поле профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:31.741821" elapsed="0.079821"/>
-</kw>
-<kw name="Save Settings" owner="keywords">
+<kw name="Publish Article" owner="keywords">
 <kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:41:31.822764" level="INFO">Clicks the element 'css=button[type="submit"]'.</msg>
-<arg>css=button[type="submit"]</arg>
+<msg time="2026-06-08T11:13:29.503333" level="INFO">Clicks the element 'css=button[type="button"]'.</msg>
+<arg>css=button[type="button"]</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:31.822764" elapsed="0.046493"/>
+<status status="PASS" start="2026-06-08T11:13:29.502325" elapsed="0.051333"/>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:41:33.870780" level="INFO">Slept 2 seconds.</msg>
+<msg time="2026-06-08T11:13:31.554155" level="INFO">Slept 2 seconds.</msg>
 <arg>2s</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:41:31.869257" elapsed="2.001523"/>
+<status status="PASS" start="2026-06-08T11:13:29.553658" elapsed="2.000497"/>
 </kw>
-<doc>Task: Сохранить настройки профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:31.821642" elapsed="2.049138"/>
+<doc>Task: Опубликовать статью</doc>
+<status status="PASS" start="2026-06-08T11:13:29.502325" elapsed="2.051830"/>
 </kw>
-<kw name="Settings Should Be Saved" owner="keywords">
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:33.885295" level="INFO">Waited for Element with selector css=a[href*="/@"] at state visible</msg>
-<arg>css=a[href*="/@"]</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
+<kw name="Get Url" owner="Browser">
+<arg>contains</arg>
+<arg>/editor</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
 <tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:33.879656" elapsed="0.005639"/>
+<doc>Returns the current URL.</doc>
+<status status="PASS" start="2026-06-08T11:13:31.554155" elapsed="0.002006"/>
 </kw>
-<doc>Проверить, что настройки сохранены — редирект на профиль</doc>
-<status status="PASS" start="2026-06-08T02:41:33.879656" elapsed="0.005639"/>
-</kw>
-<kw name="Open Settings Page" owner="keywords" type="TEARDOWN">
-<kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:41:34.196577" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/settings</msg>
-<arg>${BASE_URL}/settings</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:41:33.886850" elapsed="0.309727"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:34.323084" level="INFO">Waited for Element with selector css=.settings-page at state visible</msg>
-<arg>css=.settings-page</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:34.196577" elapsed="0.126507"/>
-</kw>
-<doc>Task: Открыть страницу настроек профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:33.886850" elapsed="0.437233"/>
-</kw>
-<msg time="2026-06-08T02:41:34.350754" level="INFO">Successfully changed active page: page=8af57fd0-84cd-4f8d-89da-3fdfa14f423e</msg>
-<msg time="2026-06-08T02:41:34.362976" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<msg time="2026-06-08T02:41:34.368171" level="INFO">Returned active page id</msg>
-<msg time="2026-06-08T02:41:34.370377" level="INFO">Closing current active page.</msg>
-<msg time="2026-06-08T02:41:34.381326" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<doc>Preconditions: пользователь авторизован, открыта страница настроек
-Test Data: Bio: Automated test bio
-Expected Result: настройки сохранены, редирект на профиль</doc>
-<status status="PASS" start="2026-06-08T02:41:31.302211" elapsed="3.021872"/>
+<msg time="2026-06-08T11:13:31.565888" level="INFO">Closing current active page.</msg>
+<msg time="2026-06-08T11:13:31.580377" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
+<doc>Preconditions: пользователь авторизован
+Test Data: Body: пусто, остальные поля заполнены
+Expected Result: статья не создана, остаёмся на странице редактора</doc>
+<status status="PASS" start="2026-06-08T11:13:29.048111" elapsed="2.508050"/>
 </test>
-<test id="s1-t3" name="Тест 22 - Изменение имени пользователя" line="42">
-<kw name="Open Settings Page" owner="keywords">
-<kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:41:34.983953" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/settings</msg>
-<arg>${BASE_URL}/settings</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:41:34.388980" elapsed="0.594973"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:35.111872" level="INFO">Waited for Element with selector css=.settings-page at state visible</msg>
-<arg>css=.settings-page</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:34.983953" elapsed="0.127919"/>
-</kw>
-<doc>Task: Открыть страницу настроек профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:34.388980" elapsed="0.722892"/>
-</kw>
-<kw name="Update Profile Field" owner="keywords">
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:41:35.113880" level="INFO">Clicks the element 'css=input[placeholder="Username"]'.</msg>
-<arg>${selector}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:35.112880" elapsed="0.024027"/>
-</kw>
-<kw name="Keyboard Key" owner="Browser">
-<arg>press</arg>
-<arg>Control+a</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Press a keyboard key on the virtual keyboard or set a key up or down.</doc>
-<status status="PASS" start="2026-06-08T02:41:35.136907" elapsed="0.006179"/>
-</kw>
-<kw name="Keyboard Input" owner="Browser">
-<arg>type</arg>
-<arg>${value}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Input text into page with virtual keyboard.</doc>
-<status status="PASS" start="2026-06-08T02:41:35.143086" elapsed="0.027526"/>
-</kw>
-<arg>css=input[placeholder="Username"]</arg>
-<arg>testuser</arg>
-<doc>Task: Обновить поле профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:35.112880" elapsed="0.057732"/>
-</kw>
-<kw name="Save Settings" owner="keywords">
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:41:35.171662" level="INFO">Clicks the element 'css=button[type="submit"]'.</msg>
-<arg>css=button[type="submit"]</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:35.171137" elapsed="0.046603"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:41:37.218816" level="INFO">Slept 2 seconds.</msg>
-<arg>2s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:41:35.218745" elapsed="2.000071"/>
-</kw>
-<doc>Task: Сохранить настройки профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:35.170612" elapsed="2.048204"/>
-</kw>
-<kw name="Settings Should Be Saved" owner="keywords">
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:37.226923" level="INFO">Waited for Element with selector css=a[href*="/@"] at state visible</msg>
-<arg>css=a[href*="/@"]</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:37.219823" elapsed="0.008099"/>
-</kw>
-<doc>Проверить, что настройки сохранены — редирект на профиль</doc>
-<status status="PASS" start="2026-06-08T02:41:37.218816" elapsed="0.009106"/>
-</kw>
-<kw name="Open Settings Page" owner="keywords" type="TEARDOWN">
-<kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:41:37.539471" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/settings</msg>
-<arg>${BASE_URL}/settings</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:41:37.227922" elapsed="0.311549"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:37.660794" level="INFO">Waited for Element with selector css=.settings-page at state visible</msg>
-<arg>css=.settings-page</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:37.540475" elapsed="0.120319"/>
-</kw>
-<doc>Task: Открыть страницу настроек профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:37.227922" elapsed="0.432872"/>
-</kw>
-<msg time="2026-06-08T02:41:37.682913" level="INFO">Successfully changed active page: page=78d40935-814b-4df3-bc63-47b4139dc3d5</msg>
-<msg time="2026-06-08T02:41:37.696026" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<msg time="2026-06-08T02:41:37.702024" level="INFO">Returned active page id</msg>
-<msg time="2026-06-08T02:41:37.703609" level="INFO">Closing current active page.</msg>
-<msg time="2026-06-08T02:41:37.716538" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<doc>Preconditions: пользователь авторизован, открыта страница настроек
-Test Data: Username: testuser
-Expected Result: настройки сохранены, редирект на профиль</doc>
-<status status="PASS" start="2026-06-08T02:41:34.382325" elapsed="3.278469"/>
-</test>
-<test id="s1-t4" name="Тест 23 - Изменение фото профиля" line="56">
-<kw name="Open Settings Page" owner="keywords">
-<kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:41:38.020049" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/settings</msg>
-<arg>${BASE_URL}/settings</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:41:37.724077" elapsed="0.295972"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:38.142844" level="INFO">Waited for Element with selector css=.settings-page at state visible</msg>
-<arg>css=.settings-page</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:38.020049" elapsed="0.122795"/>
-</kw>
-<doc>Task: Открыть страницу настроек профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:37.724077" elapsed="0.419767"/>
-</kw>
-<kw name="Update Profile Field" owner="keywords">
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:41:38.144843" level="INFO">Clicks the element 'css=input[placeholder="URL of profile picture"]'.</msg>
-<arg>${selector}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:38.143844" elapsed="0.023621"/>
-</kw>
-<kw name="Keyboard Key" owner="Browser">
-<arg>press</arg>
-<arg>Control+a</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Press a keyboard key on the virtual keyboard or set a key up or down.</doc>
-<status status="PASS" start="2026-06-08T02:41:38.167465" elapsed="0.004527"/>
-</kw>
-<kw name="Keyboard Input" owner="Browser">
-<arg>type</arg>
-<arg>${value}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Input text into page with virtual keyboard.</doc>
-<status status="PASS" start="2026-06-08T02:41:38.171992" elapsed="0.066036"/>
-</kw>
-<arg>css=input[placeholder="URL of profile picture"]</arg>
-<arg>https://i.pravatar.cc/150</arg>
-<doc>Task: Обновить поле профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:38.143844" elapsed="0.094184"/>
-</kw>
-<kw name="Save Settings" owner="keywords">
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:41:38.239028" level="INFO">Clicks the element 'css=button[type="submit"]'.</msg>
-<arg>css=button[type="submit"]</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:38.239028" elapsed="0.046172"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:41:40.285225" level="INFO">Slept 2 seconds.</msg>
-<arg>2s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:41:38.285200" elapsed="2.000025"/>
-</kw>
-<doc>Task: Сохранить настройки профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:38.238028" elapsed="2.047197"/>
-</kw>
-<kw name="Settings Should Be Saved" owner="keywords">
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:40.292587" level="INFO">Waited for Element with selector css=a[href*="/@"] at state visible</msg>
-<arg>css=a[href*="/@"]</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:40.286238" elapsed="0.006349"/>
-</kw>
-<doc>Проверить, что настройки сохранены — редирект на профиль</doc>
-<status status="PASS" start="2026-06-08T02:41:40.286238" elapsed="0.006349"/>
-</kw>
-<kw name="Open Settings Page" owner="keywords" type="TEARDOWN">
-<kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:41:40.598512" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/settings</msg>
-<arg>${BASE_URL}/settings</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:41:40.293952" elapsed="0.304560"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:40.727024" level="INFO">Waited for Element with selector css=.settings-page at state visible</msg>
-<arg>css=.settings-page</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:40.598512" elapsed="0.129512"/>
-</kw>
-<doc>Task: Открыть страницу настроек профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:40.292587" elapsed="0.435437"/>
-</kw>
-<msg time="2026-06-08T02:41:40.747359" level="INFO">Successfully changed active page: page=5e7b77c0-3758-4b62-b56d-238d24ddbeb3</msg>
-<msg time="2026-06-08T02:41:40.759853" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<msg time="2026-06-08T02:41:40.765831" level="INFO">Returned active page id</msg>
-<msg time="2026-06-08T02:41:40.767828" level="INFO">Closing current active page.</msg>
-<msg time="2026-06-08T02:41:40.780522" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<doc>Preconditions: пользователь авторизован, открыта страница настроек
-Test Data: URL: https://i.pravatar.cc/150
-Expected Result: настройки сохранены, редирект на профиль</doc>
-<status status="PASS" start="2026-06-08T02:41:37.717538" elapsed="3.010486"/>
-</test>
-<test id="s1-t5" name="Тест 24 - Страница настроек недоступна без авторизации" line="70">
+<test id="s1-t5" name="Тест 16 - Просмотр статьи без авторизации" line="81">
+<kw name="Open Without Authorization" owner="keywords" type="SETUP">
 <kw name="New Context" owner="Browser">
-<msg time="2026-06-08T02:41:40.791626" level="INFO">{
+<msg time="2026-06-08T11:13:31.589852" level="INFO">{
   "acceptDownloads": true,
   "bypassCSP": false,
   "forcedColors": "none",
@@ -505,1162 +558,596 @@ Expected Result: настройки сохранены, редирект на п
     "height": 720
   }
 }</msg>
-<msg time="2026-06-08T02:41:40.801211" level="INFO">Successfully created context. </msg>
-<msg time="2026-06-08T02:41:40.801211" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<msg time="2026-06-08T11:13:31.599655" level="INFO">Successfully created context. </msg>
+<msg time="2026-06-08T11:13:31.599655" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Create a new BrowserContext with specified options.</doc>
-<status status="PASS" start="2026-06-08T02:41:40.790132" elapsed="0.012079"/>
+<status status="PASS" start="2026-06-08T11:13:31.587602" elapsed="0.012053"/>
 </kw>
 <kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:41:41.579990" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/settings</msg>
-<arg>${BASE_URL}/settings</arg>
+<msg time="2026-06-08T11:13:32.384300" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100</msg>
+<arg>${BASE_URL}</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:41:40.802211" elapsed="0.778364"/>
+<status status="PASS" start="2026-06-08T11:13:31.599655" elapsed="0.784645"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:41.615903" level="INFO">Waited for Element with selector css=.settings-page at state visible</msg>
-<arg>css=.settings-page</arg>
+<msg time="2026-06-08T11:13:32.413936" level="INFO">Waited for Element with selector css=.navbar at state visible</msg>
+<arg>css=.navbar</arg>
 <arg>visible</arg>
 <arg>timeout=${TIMEOUT}</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:41.580575" elapsed="0.035328"/>
+<status status="PASS" start="2026-06-08T11:13:32.384300" elapsed="0.029636"/>
+</kw>
+<doc>Task: Очистить cookies и открыть главную без авторизации</doc>
+<status status="PASS" start="2026-06-08T11:13:31.587602" elapsed="0.826334"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-06-08T11:13:32.708718" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-06-08T11:13:32.413936" elapsed="0.296064"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-06-08T11:13:32.737927" level="INFO">Waited for Element with selector css=.feed-toggle at state visible</msg>
+<arg>css=.feed-toggle</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-06-08T11:13:32.710000" elapsed="0.030118"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-06-08T11:13:32.740118" level="INFO">Clicks the element 'text=Global Feed'.</msg>
+<arg>text=Global Feed</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:32.740118" elapsed="0.033202"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-08T11:13:34.774395" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-08T11:13:32.773320" elapsed="2.001075"/>
 </kw>
 <kw name="Get Element Count" owner="Browser">
-<arg>css=a[href*="/@"]</arg>
-<arg>==</arg>
-<arg>0</arg>
+<arg>css=.article-preview</arg>
+<arg>&gt;=</arg>
+<arg>1</arg>
 <tag>Assertion</tag>
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns the count of elements found with ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:41.617216" elapsed="0.003009"/>
+<status status="PASS" start="2026-06-08T11:13:34.774395" elapsed="0.006027"/>
+</kw>
+<kw name="Get Elements" owner="Browser">
+<msg time="2026-06-08T11:13:34.789662" level="INFO">Found 4 Locators successfully.</msg>
+<msg time="2026-06-08T11:13:34.789662" level="INFO">${links} = ['css=a[href*="/article/"] &gt;&gt; nth=0', 'css=a[href*="/article/"] &gt;&gt; nth=1', 'css=a[href*="/article/"] &gt;&gt; nth=2', 'css=a[href*="/article/"] &gt;&gt; nth=3']</msg>
+<var>${links}</var>
+<arg>css=a[href*="/article/"]</arg>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns a reference to Playwright [https://playwright.dev/docs/api/class-locator|Locator]
+for all matched elements by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:34.780422" elapsed="0.009240"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-06-08T11:13:34.790662" level="INFO">Clicks the element 'css=a[href*="/article/"] &gt;&gt; nth=0'.</msg>
+<arg>${links}[0]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:34.789662" elapsed="0.031615"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-06-08T11:13:34.922320" level="INFO">Waited for Element with selector css=.article-page at state visible</msg>
+<arg>css=.article-page</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-06-08T11:13:34.821277" elapsed="0.102044"/>
 </kw>
 <kw name="Close Context" owner="Browser">
-<msg time="2026-06-08T02:41:41.625648" level="INFO">Switching browser to CURRENT</msg>
-<msg time="2026-06-08T02:41:41.627660" level="INFO">Returned active browser id. CURRENT</msg>
-<msg time="2026-06-08T02:41:41.630659" level="INFO">Switching context to CURRENT in CURRENT</msg>
-<msg time="2026-06-08T02:41:41.632916" level="INFO">Returned active context id: CURRENT</msg>
-<msg time="2026-06-08T02:41:41.632916" level="INFO">Switching context to context=8bb07fb8-1aaa-4139-b80a-b7a1e069a34c in CURRENT</msg>
-<msg time="2026-06-08T02:41:41.635184" level="INFO">Successfully changed active context: context=8bb07fb8-1aaa-4139-b80a-b7a1e069a34c</msg>
-<msg time="2026-06-08T02:41:41.649905" level="INFO">Successfully closed Context</msg>
+<msg time="2026-06-08T11:13:34.926628" level="INFO">Switching browser to CURRENT</msg>
+<msg time="2026-06-08T11:13:34.928625" level="INFO">Returned active browser id. CURRENT</msg>
+<msg time="2026-06-08T11:13:34.929921" level="INFO">Switching context to CURRENT in CURRENT</msg>
+<msg time="2026-06-08T11:13:34.932987" level="INFO">Returned active context id: CURRENT</msg>
+<msg time="2026-06-08T11:13:34.932987" level="INFO">Switching context to context=f11bbedc-fd01-489a-8952-7afdbd7b1b1e in CURRENT</msg>
+<msg time="2026-06-08T11:13:34.936903" level="INFO">Successfully changed active context: context=f11bbedc-fd01-489a-8952-7afdbd7b1b1e</msg>
+<msg time="2026-06-08T11:13:34.953205" level="INFO">Successfully closed Context</msg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Closes a Context.</doc>
-<status status="PASS" start="2026-06-08T02:41:41.621648" elapsed="0.028257"/>
+<status status="PASS" start="2026-06-08T11:13:34.923321" elapsed="0.029884"/>
 </kw>
-<doc>Preconditions: пользователь НЕ авторизован
-Test Data: нет
-Expected Result: на странице настроек отсутствуют
-элементы авторизованного пользователя</doc>
-<status status="PASS" start="2026-06-08T02:41:40.782013" elapsed="0.867892"/>
-</test>
-<test id="s1-t6" name="Тест 25 - Открытие страницы профиля пользователя" line="84">
-<kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:41:42.298163" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/@testuser</msg>
-<arg>${BASE_URL}/@testuser</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:41:41.680137" elapsed="0.618026"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:42.427873" level="INFO">Waited for Element with selector css=.profile-page at state visible</msg>
-<arg>css=.profile-page</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:42.300856" elapsed="0.127017"/>
-</kw>
-<kw name="Get Element" owner="Browser">
-<msg time="2026-06-08T02:41:42.433883" level="INFO">Locator found successfully.</msg>
-<arg>css=.user-info h4</arg>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns a reference to a Playwright [https://playwright.dev/docs/api/class-locator|Locator].</doc>
-<status status="PASS" start="2026-06-08T02:41:42.427873" elapsed="0.006010"/>
-</kw>
-<msg time="2026-06-08T02:41:42.442111" level="INFO">Closing current active page.</msg>
-<msg time="2026-06-08T02:41:42.453525" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<doc>Preconditions: пользователь авторизован
-Test Data: нет
-Expected Result: страница профиля открывается,
-отображается имя пользователя testuser</doc>
-<status status="PASS" start="2026-06-08T02:41:41.673650" elapsed="0.760233"/>
-</test>
-<test id="s1-t7" name="Тест 26 - Профиль отображает статьи пользователя" line="96">
-<kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:41:42.903681" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/@testuser</msg>
-<arg>${BASE_URL}/@testuser</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:41:42.462398" elapsed="0.441283"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:43.028384" level="INFO">Waited for Element with selector css=.profile-page at state visible</msg>
-<arg>css=.profile-page</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:42.904195" elapsed="0.124189"/>
-</kw>
-<kw name="Get Text" owner="Browser">
-<msg time="2026-06-08T02:41:43.091086" level="INFO">Text: 'testuser'</msg>
-<arg>css=.user-info h4</arg>
-<arg>==</arg>
-<arg>testuser</arg>
-<tag>Assertion</tag>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:43.028888" elapsed="0.062198"/>
-</kw>
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:41:43.092361" level="INFO">Clicks the element 'text=My Articles'.</msg>
-<arg>text=My Articles</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:43.091086" elapsed="0.031700"/>
-</kw>
+<kw name="Login As Test User" owner="keywords" type="TEARDOWN">
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:41:45.124109" level="INFO">Slept 2 seconds.</msg>
-<arg>2s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:41:43.122786" elapsed="2.001323"/>
-</kw>
-<kw name="Get Element Count" owner="Browser">
-<arg>css=.article-preview</arg>
-<arg>&gt;=</arg>
-<arg>1</arg>
-<tag>Assertion</tag>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns the count of elements found with ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:45.124615" elapsed="0.001819"/>
-</kw>
-<kw name="Get Element" owner="Browser">
-<msg time="2026-06-08T02:41:45.136921" level="INFO">Locator found successfully.</msg>
-<arg>text=Favorited Articles</arg>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns a reference to a Playwright [https://playwright.dev/docs/api/class-locator|Locator].</doc>
-<status status="PASS" start="2026-06-08T02:41:45.126434" elapsed="0.010487"/>
-</kw>
-<msg time="2026-06-08T02:41:45.145711" level="INFO">Closing current active page.</msg>
-<msg time="2026-06-08T02:41:45.160708" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<doc>Preconditions: пользователь авторизован, создал хотя бы одну статью
-Test Data: нет
-Expected Result: на странице профиля отображается имя пользователя,
-вкладка My Articles активна и содержит статьи пользователя</doc>
-<status status="PASS" start="2026-06-08T02:41:42.453525" elapsed="2.683396"/>
-</test>
-<test id="s1-t8" name="Тест 27 - Добавление статьи в избранное и проверка во вкладке Favorited" line="112">
-<kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:41:45.464756" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100</msg>
-<arg>${BASE_URL}</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:41:45.170444" elapsed="0.294312"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:45.593191" level="INFO">Waited for Element with selector css=.feed-toggle at state visible</msg>
-<arg>css=.feed-toggle</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:45.464756" elapsed="0.128435"/>
-</kw>
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:41:45.594191" level="INFO">Clicks the element 'text=Global Feed'.</msg>
-<arg>text=Global Feed</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:45.594191" elapsed="0.028889"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:41:47.624737" level="INFO">Slept 2 seconds.</msg>
-<arg>2s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:41:45.623554" elapsed="2.001183"/>
-</kw>
-<kw name="Get Elements" owner="Browser">
-<msg time="2026-06-08T02:41:47.631757" level="INFO">Found 4 Locators successfully.</msg>
-<msg time="2026-06-08T02:41:47.632744" level="INFO">${favbtns} = ['css=.btn-outline-primary &gt;&gt; nth=0', 'css=.btn-outline-primary &gt;&gt; nth=1', 'css=.btn-outline-primary &gt;&gt; nth=2', 'css=.btn-outline-primary &gt;&gt; nth=3']</msg>
-<var>${favbtns}</var>
-<arg>css=.btn-outline-primary</arg>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns a reference to Playwright [https://playwright.dev/docs/api/class-locator|Locator]
-for all matched elements by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:47.624737" elapsed="0.008007"/>
-</kw>
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:41:47.633745" level="INFO">Clicks the element 'css=.btn-outline-primary &gt;&gt; nth=0'.</msg>
-<arg>${favbtns}[0]</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:47.632744" elapsed="0.031707"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:41:49.665948" level="INFO">Slept 2 seconds.</msg>
-<arg>2s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:41:47.665565" elapsed="2.000383"/>
-</kw>
-<kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:41:49.956985" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/@testuser</msg>
-<arg>${BASE_URL}/@testuser</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:41:49.665948" elapsed="0.291037"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:50.091454" level="INFO">Waited for Element with selector css=.profile-page at state visible</msg>
-<arg>css=.profile-page</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:49.957983" elapsed="0.133991"/>
-</kw>
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:41:50.092488" level="INFO">Clicks the element 'text=Favorited Articles'.</msg>
-<arg>text=Favorited Articles</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:50.091974" elapsed="0.055381"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:41:52.147510" level="INFO">Slept 2 seconds.</msg>
-<arg>2s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:41:50.147355" elapsed="2.000155"/>
-</kw>
-<kw name="Get Element Count" owner="Browser">
-<arg>css=.article-preview</arg>
-<arg>&gt;=</arg>
-<arg>1</arg>
-<tag>Assertion</tag>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns the count of elements found with ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:52.148044" elapsed="0.005281"/>
-</kw>
-<msg time="2026-06-08T02:41:52.178401" level="INFO">Successfully changed active page: page=bc5ddd55-77fb-4a9f-81b0-d522648470ac</msg>
-<msg time="2026-06-08T02:41:52.199117" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<msg time="2026-06-08T02:41:52.203182" level="INFO">Returned active page id</msg>
-<msg time="2026-06-08T02:41:52.205217" level="INFO">Closing current active page.</msg>
-<msg time="2026-06-08T02:41:52.218308" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<doc>Preconditions: пользователь авторизован, в Global Feed есть статьи
-Test Data: нет
-Expected Result: статья добавлена в избранное, отображается
-во вкладке Favorited Articles на странице профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:45.161829" elapsed="6.992052"/>
-</test>
-<test id="s1-t9" name="Тест 28 - Изменение нескольких полей профиля одновременно" line="133">
-<kw name="Open Settings Page" owner="keywords">
-<kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:41:52.533551" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/settings</msg>
-<arg>${BASE_URL}/settings</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:41:52.226401" elapsed="0.307150"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:52.658952" level="INFO">Waited for Element with selector css=.settings-page at state visible</msg>
-<arg>css=.settings-page</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:52.533551" elapsed="0.125401"/>
-</kw>
-<doc>Task: Открыть страницу настроек профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:52.225402" elapsed="0.433550"/>
-</kw>
-<kw name="Update Profile Field" owner="keywords">
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:41:52.660952" level="INFO">Clicks the element 'css=textarea[placeholder="Short bio about you"]'.</msg>
-<arg>${selector}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:52.659950" elapsed="0.023410"/>
-</kw>
-<kw name="Keyboard Key" owner="Browser">
-<arg>press</arg>
-<arg>Control+a</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Press a keyboard key on the virtual keyboard or set a key up or down.</doc>
-<status status="PASS" start="2026-06-08T02:41:52.683360" elapsed="0.008760"/>
-</kw>
-<kw name="Keyboard Input" owner="Browser">
-<arg>type</arg>
-<arg>${value}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Input text into page with virtual keyboard.</doc>
-<status status="PASS" start="2026-06-08T02:41:52.692120" elapsed="0.078497"/>
-</kw>
-<arg>css=textarea[placeholder="Short bio about you"]</arg>
-<arg>Updated bio text for test</arg>
-<doc>Task: Обновить поле профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:52.659950" elapsed="0.111171"/>
-</kw>
-<kw name="Update Profile Field" owner="keywords">
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:41:52.772695" level="INFO">Clicks the element 'css=input[placeholder="Username"]'.</msg>
-<arg>${selector}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:52.771642" elapsed="0.042326"/>
-</kw>
-<kw name="Keyboard Key" owner="Browser">
-<arg>press</arg>
-<arg>Control+a</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Press a keyboard key on the virtual keyboard or set a key up or down.</doc>
-<status status="PASS" start="2026-06-08T02:41:52.813968" elapsed="0.005666"/>
-</kw>
-<kw name="Keyboard Input" owner="Browser">
-<arg>type</arg>
-<arg>${value}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Input text into page with virtual keyboard.</doc>
-<status status="PASS" start="2026-06-08T02:41:52.819634" elapsed="0.020212"/>
-</kw>
-<arg>css=input[placeholder="Username"]</arg>
-<arg>testuser</arg>
-<doc>Task: Обновить поле профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:52.771121" elapsed="0.069723"/>
-</kw>
-<kw name="Update Profile Field" owner="keywords">
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:41:52.841839" level="INFO">Clicks the element 'css=input[placeholder="URL of profile picture"]'.</msg>
-<arg>${selector}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:52.840844" elapsed="0.040168"/>
-</kw>
-<kw name="Keyboard Key" owner="Browser">
-<arg>press</arg>
-<arg>Control+a</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Press a keyboard key on the virtual keyboard or set a key up or down.</doc>
-<status status="PASS" start="2026-06-08T02:41:52.881012" elapsed="0.005328"/>
-</kw>
-<kw name="Keyboard Input" owner="Browser">
-<arg>type</arg>
-<arg>${value}</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Input text into page with virtual keyboard.</doc>
-<status status="PASS" start="2026-06-08T02:41:52.887337" elapsed="0.057160"/>
-</kw>
-<arg>css=input[placeholder="URL of profile picture"]</arg>
-<arg>https://i.pravatar.cc/200</arg>
-<doc>Task: Обновить поле профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:52.840844" elapsed="0.103653"/>
-</kw>
-<kw name="Save Settings" owner="keywords">
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:41:52.945498" level="INFO">Clicks the element 'css=button[type="submit"]'.</msg>
-<arg>css=button[type="submit"]</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:52.945498" elapsed="0.070262"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:41:55.016847" level="INFO">Slept 2 seconds.</msg>
-<arg>2s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:41:53.015760" elapsed="2.001087"/>
-</kw>
-<doc>Task: Сохранить настройки профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:52.945498" elapsed="2.071349"/>
-</kw>
-<kw name="Settings Should Be Saved" owner="keywords">
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:55.023862" level="INFO">Waited for Element with selector css=a[href*="/@"] at state visible</msg>
-<arg>css=a[href*="/@"]</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:55.018205" elapsed="0.005657"/>
-</kw>
-<doc>Проверить, что настройки сохранены — редирект на профиль</doc>
-<status status="PASS" start="2026-06-08T02:41:55.017868" elapsed="0.005994"/>
-</kw>
-<kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:41:55.309323" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/@testuser</msg>
-<arg>${BASE_URL}/@testuser</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:41:55.024860" elapsed="0.284463"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:55.442813" level="INFO">Waited for Element with selector css=.profile-page at state visible</msg>
-<arg>css=.profile-page</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:55.309323" elapsed="0.133490"/>
-</kw>
-<kw name="Get Text" owner="Browser">
-<msg time="2026-06-08T02:41:55.502724" level="INFO">Text: 'testuser'</msg>
-<arg>css=.user-info h4</arg>
-<arg>==</arg>
-<arg>testuser</arg>
-<tag>Assertion</tag>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:55.442813" elapsed="0.061041"/>
-</kw>
-<kw name="Open Settings Page" owner="keywords" type="TEARDOWN">
-<kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:41:55.807851" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/settings</msg>
-<arg>${BASE_URL}/settings</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:41:55.503854" elapsed="0.303997"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:55.939831" level="INFO">Waited for Element with selector css=.settings-page at state visible</msg>
-<arg>css=.settings-page</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:55.807851" elapsed="0.132982"/>
-</kw>
-<doc>Task: Открыть страницу настроек профиля</doc>
-<status status="PASS" start="2026-06-08T02:41:55.503854" elapsed="0.436979"/>
-</kw>
-<msg time="2026-06-08T02:41:55.961886" level="INFO">Successfully changed active page: page=351ab62c-2342-45d5-8826-73c39612f997</msg>
-<msg time="2026-06-08T02:41:55.974005" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<msg time="2026-06-08T02:41:55.978499" level="INFO">Returned active page id</msg>
-<msg time="2026-06-08T02:41:55.995424" level="INFO">Successfully changed active page: page=4cca5eda-ff09-4938-8c2e-db945ad066bb</msg>
-<msg time="2026-06-08T02:41:56.007733" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<msg time="2026-06-08T02:41:56.014249" level="INFO">Returned active page id</msg>
-<msg time="2026-06-08T02:41:56.016726" level="INFO">Closing current active page.</msg>
-<msg time="2026-06-08T02:41:56.029768" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<doc>Preconditions: пользователь авторизован, открыта страница настроек
-Test Data: Bio: Updated bio text, Username: testuser
-Expected Result: все поля обновлены, настройки сохранены,
-редирект на профиль, имя пользователя совпадает с введённым</doc>
-<status status="PASS" start="2026-06-08T02:41:52.219310" elapsed="3.721523"/>
-</test>
-<test id="s1-t10" name="Тест 29 - Проверка счётчика избранного у статьи" line="158">
-<kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:41:56.640635" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100</msg>
-<arg>${BASE_URL}</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:41:56.037086" elapsed="0.603549"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:41:56.774345" level="INFO">Waited for Element with selector css=.feed-toggle at state visible</msg>
-<arg>css=.feed-toggle</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:41:56.640635" elapsed="0.133710"/>
-</kw>
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:41:56.776654" level="INFO">Clicks the element 'text=Global Feed'.</msg>
-<arg>text=Global Feed</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:56.774345" elapsed="0.045496"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:41:58.821373" level="INFO">Slept 2 seconds.</msg>
-<arg>2s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:41:56.820840" elapsed="2.000533"/>
-</kw>
-<kw name="Get Element Count" owner="Browser">
-<arg>css=.article-preview</arg>
-<arg>&gt;=</arg>
-<arg>1</arg>
-<tag>Assertion</tag>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns the count of elements found with ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:58.821373" elapsed="0.004676"/>
-</kw>
-<kw name="Get Elements" owner="Browser">
-<msg time="2026-06-08T02:41:58.834268" level="INFO">Found 3 Locators successfully.</msg>
-<msg time="2026-06-08T02:41:58.834268" level="INFO">${favbtns} = ['css=.btn-outline-primary &gt;&gt; nth=0', 'css=.btn-outline-primary &gt;&gt; nth=1', 'css=.btn-outline-primary &gt;&gt; nth=2']</msg>
-<var>${favbtns}</var>
-<arg>css=.btn-outline-primary</arg>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns a reference to Playwright [https://playwright.dev/docs/api/class-locator|Locator]
-for all matched elements by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:58.826049" elapsed="0.008219"/>
-</kw>
-<kw name="Get Text" owner="Browser">
-<msg time="2026-06-08T02:41:58.855851" level="INFO">Text: ' 2'</msg>
-<msg time="2026-06-08T02:41:58.855851" level="INFO">${before} =  2</msg>
-<var>${before}</var>
-<arg>${favbtns}[0]</arg>
-<tag>Assertion</tag>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:58.834268" elapsed="0.021583"/>
-</kw>
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:41:58.856850" level="INFO">Clicks the element 'css=.btn-outline-primary &gt;&gt; nth=0'.</msg>
-<arg>${favbtns}[0]</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:41:58.855851" elapsed="0.024389"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:42:00.881993" level="INFO">Slept 2 seconds.</msg>
-<arg>2s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:41:58.881241" elapsed="2.000752"/>
-</kw>
-<kw name="Get Elements" owner="Browser">
-<msg time="2026-06-08T02:42:00.885830" level="INFO">Found 2 Locators successfully.</msg>
-<msg time="2026-06-08T02:42:00.885830" level="INFO">${favbtns2} = ['css=.btn-primary &gt;&gt; nth=0', 'css=.btn-primary &gt;&gt; nth=1']</msg>
-<var>${favbtns2}</var>
-<arg>css=.btn-primary</arg>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns a reference to Playwright [https://playwright.dev/docs/api/class-locator|Locator]
-for all matched elements by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:00.881993" elapsed="0.003837"/>
-</kw>
-<kw name="Get Text" owner="Browser">
-<msg time="2026-06-08T02:42:00.903701" level="INFO">Text: ' 3'</msg>
-<msg time="2026-06-08T02:42:00.903701" level="INFO">${after} =  3</msg>
-<var>${after}</var>
-<arg>${favbtns2}[0]</arg>
-<tag>Assertion</tag>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:00.885830" elapsed="0.017871"/>
-</kw>
-<kw name="Should Not Be Equal" owner="BuiltIn">
-<arg>${before}</arg>
-<arg>${after}</arg>
-<doc>Fails if the given objects are equal.</doc>
-<status status="PASS" start="2026-06-08T02:42:00.904375" elapsed="0.000000"/>
-</kw>
-<msg time="2026-06-08T02:42:00.905278" level="INFO">Closing current active page.</msg>
-<msg time="2026-06-08T02:42:00.928072" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<doc>Preconditions: пользователь авторизован, в Global Feed есть статьи
-Test Data: нет
-Expected Result: после нажатия кнопки избранного счётчик
-лайков у статьи увеличивается на 1</doc>
-<status status="PASS" start="2026-06-08T02:41:56.030293" elapsed="4.874985"/>
-</test>
-<test id="s1-t11" name="Тест 30 - Переход на профиль автора статьи со страницы статьи" line="178">
-<kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:42:01.189069" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100</msg>
-<arg>${BASE_URL}</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:42:00.935824" elapsed="0.253245"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:42:01.322461" level="INFO">Waited for Element with selector css=.feed-toggle at state visible</msg>
-<arg>css=.feed-toggle</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:42:01.189069" elapsed="0.133392"/>
-</kw>
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:42:01.325746" level="INFO">Clicks the element 'text=Global Feed'.</msg>
-<arg>text=Global Feed</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:01.325746" elapsed="0.043088"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:42:03.369960" level="INFO">Slept 2 seconds.</msg>
-<arg>2s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:42:01.368834" elapsed="2.001126"/>
-</kw>
-<kw name="Get Element Count" owner="Browser">
-<arg>css=.article-preview</arg>
-<arg>&gt;=</arg>
-<arg>1</arg>
-<tag>Assertion</tag>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns the count of elements found with ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:03.369960" elapsed="0.005606"/>
-</kw>
-<kw name="Get Elements" owner="Browser">
-<msg time="2026-06-08T02:42:03.384370" level="INFO">Found 4 Locators successfully.</msg>
-<msg time="2026-06-08T02:42:03.384370" level="INFO">${links} = ['css=a[href*="/article/"] &gt;&gt; nth=0', 'css=a[href*="/article/"] &gt;&gt; nth=1', 'css=a[href*="/article/"] &gt;&gt; nth=2', 'css=a[href*="/article/"] &gt;&gt; nth=3']</msg>
-<var>${links}</var>
-<arg>css=a[href*="/article/"]</arg>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns a reference to Playwright [https://playwright.dev/docs/api/class-locator|Locator]
-for all matched elements by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:03.375566" elapsed="0.008804"/>
-</kw>
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:42:03.385383" level="INFO">Clicks the element 'css=a[href*="/article/"] &gt;&gt; nth=0'.</msg>
-<arg>${links}[0]</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:03.384370" elapsed="0.035269"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:42:03.616058" level="INFO">Waited for Element with selector css=.article-page at state visible</msg>
-<arg>css=.article-page</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:42:03.419639" elapsed="0.196419"/>
-</kw>
-<kw name="Get Text" owner="Browser">
-<msg time="2026-06-08T02:42:03.635937" level="INFO">Text: 'johndoe'</msg>
-<msg time="2026-06-08T02:42:03.635937" level="INFO">${author} = johndoe</msg>
-<var>${author}</var>
-<arg>css=.author</arg>
-<tag>Assertion</tag>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:03.616058" elapsed="0.019879"/>
-</kw>
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:42:03.637039" level="INFO">Clicks the element 'css=.author'.</msg>
-<arg>css=.author</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:03.637039" elapsed="0.030924"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:42:05.669479" level="INFO">Slept 2 seconds.</msg>
-<arg>2s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:42:03.667963" elapsed="2.001516"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:42:05.671230" level="INFO">Waited for Element with selector css=.profile-page at state visible</msg>
-<arg>css=.profile-page</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:42:05.669479" elapsed="0.001751"/>
-</kw>
-<kw name="Get Text" owner="Browser">
-<msg time="2026-06-08T02:42:05.689745" level="INFO">Text: 'johndoe'</msg>
-<arg>css=.user-info h4</arg>
-<arg>==</arg>
-<arg>${author}</arg>
-<tag>Assertion</tag>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:05.671230" elapsed="0.018515"/>
-</kw>
-<kw name="Get Element" owner="Browser">
-<msg time="2026-06-08T02:42:05.691733" level="INFO">Locator found successfully.</msg>
-<arg>text=My Articles</arg>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns a reference to a Playwright [https://playwright.dev/docs/api/class-locator|Locator].</doc>
-<status status="PASS" start="2026-06-08T02:42:05.689745" elapsed="0.001988"/>
-</kw>
-<kw name="Get Element" owner="Browser">
-<msg time="2026-06-08T02:42:05.695705" level="INFO">Locator found successfully.</msg>
-<arg>text=Favorited Articles</arg>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns a reference to a Playwright [https://playwright.dev/docs/api/class-locator|Locator].</doc>
-<status status="PASS" start="2026-06-08T02:42:05.691733" elapsed="0.008442"/>
-</kw>
-<msg time="2026-06-08T02:42:05.708086" level="INFO">Closing current active page.</msg>
-<msg time="2026-06-08T02:42:05.723134" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<doc>Preconditions: пользователь авторизован, в Global Feed есть статьи
-Test Data: нет
-Expected Result: после клика на имя автора открывается страница
-профиля этого автора, отображается его имя и вкладки My Articles</doc>
-<status status="PASS" start="2026-06-08T02:42:00.928072" elapsed="4.772103"/>
-</test>
-<test id="s1-t12" name="Тест 31 - Проверка, что чужие статьи нельзя редактировать" line="202">
-<kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:42:06.006637" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100</msg>
-<arg>${BASE_URL}</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:42:05.731564" elapsed="0.275073"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:42:06.123866" level="INFO">Waited for Element with selector css=.feed-toggle at state visible</msg>
-<arg>css=.feed-toggle</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:42:06.006637" elapsed="0.117229"/>
-</kw>
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:42:06.124908" level="INFO">Clicks the element 'text=Global Feed'.</msg>
-<arg>text=Global Feed</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:06.124908" elapsed="0.026127"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:42:08.152845" level="INFO">Slept 2 seconds.</msg>
-<arg>2s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:42:06.151035" elapsed="2.001810"/>
-</kw>
-<kw name="Get Element Count" owner="Browser">
-<arg>css=.article-preview</arg>
-<arg>&gt;=</arg>
-<arg>1</arg>
-<tag>Assertion</tag>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns the count of elements found with ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:08.152845" elapsed="0.004996"/>
-</kw>
-<kw name="Get Elements" owner="Browser">
-<msg time="2026-06-08T02:42:08.165970" level="INFO">Found 4 Locators successfully.</msg>
-<msg time="2026-06-08T02:42:08.165970" level="INFO">${links} = ['css=a[href*="/article/"] &gt;&gt; nth=0', 'css=a[href*="/article/"] &gt;&gt; nth=1', 'css=a[href*="/article/"] &gt;&gt; nth=2', 'css=a[href*="/article/"] &gt;&gt; nth=3']</msg>
-<var>${links}</var>
-<arg>css=a[href*="/article/"]</arg>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns a reference to Playwright [https://playwright.dev/docs/api/class-locator|Locator]
-for all matched elements by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:08.157841" elapsed="0.008129"/>
-</kw>
-<kw name="Get Element Count" owner="Browser">
-<msg time="2026-06-08T02:42:08.170018" level="INFO">${count} = 4</msg>
-<var>${count}</var>
-<arg>css=a[href*="/article/"]</arg>
-<tag>Assertion</tag>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns the count of elements found with ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:08.165970" elapsed="0.004882"/>
-</kw>
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:42:08.171928" level="INFO">Clicks the element 'css=a[href*="/article/"] &gt;&gt; nth=3'.</msg>
-<arg>${links}[${count-1}]</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:08.170852" elapsed="0.031577"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:42:08.417639" level="INFO">Waited for Element with selector css=.article-page at state visible</msg>
-<arg>css=.article-page</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:42:08.202429" elapsed="0.215210"/>
-</kw>
-<kw name="Get Element Count" owner="Browser">
-<msg time="2026-06-08T02:42:08.422131" level="INFO">${edit} = 0</msg>
-<var>${edit}</var>
-<arg>css=button.btn-outline-secondary</arg>
-<tag>Assertion</tag>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns the count of elements found with ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:08.418634" elapsed="0.003497"/>
-</kw>
-<kw name="Should Be True" owner="BuiltIn">
-<arg>${edit} == 0</arg>
-<doc>Fails if the given condition is not true.</doc>
-<status status="PASS" start="2026-06-08T02:42:08.422131" elapsed="0.001088"/>
-</kw>
-<msg time="2026-06-08T02:42:08.430452" level="INFO">Closing current active page.</msg>
-<msg time="2026-06-08T02:42:08.444250" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<doc>Preconditions: пользователь авторизован, в Global Feed есть
-статьи авторов johndoe или janesmith
-Test Data: нет
-Expected Result: на странице чужой статьи отсутствуют
-кнопки Edit Article и Delete Article</doc>
-<status status="PASS" start="2026-06-08T02:42:05.723472" elapsed="2.699747"/>
-</test>
-<test id="s1-t13" name="Тест 32 - Удаление комментария со страницы статьи" line="222">
-<kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:42:08.736994" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100</msg>
-<arg>${BASE_URL}</arg>
-<tag>BrowserControl</tag>
-<tag>Setter</tag>
-<doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:42:08.452045" elapsed="0.284949"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:42:08.856977" level="INFO">Waited for Element with selector css=.feed-toggle at state visible</msg>
-<arg>css=.feed-toggle</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:42:08.736994" elapsed="0.119983"/>
-</kw>
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:42:08.857979" level="INFO">Clicks the element 'text=Global Feed'.</msg>
-<arg>text=Global Feed</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:08.856977" elapsed="0.025160"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:42:10.883831" level="INFO">Slept 2 seconds.</msg>
-<arg>2s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:42:08.883303" elapsed="2.000528"/>
-</kw>
-<kw name="Get Element Count" owner="Browser">
-<arg>css=.article-preview</arg>
-<arg>&gt;=</arg>
-<arg>1</arg>
-<tag>Assertion</tag>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns the count of elements found with ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:10.883831" elapsed="0.005439"/>
-</kw>
-<kw name="Get Elements" owner="Browser">
-<msg time="2026-06-08T02:42:10.897482" level="INFO">Found 4 Locators successfully.</msg>
-<msg time="2026-06-08T02:42:10.897482" level="INFO">${links} = ['css=a[href*="/article/"] &gt;&gt; nth=0', 'css=a[href*="/article/"] &gt;&gt; nth=1', 'css=a[href*="/article/"] &gt;&gt; nth=2', 'css=a[href*="/article/"] &gt;&gt; nth=3']</msg>
-<var>${links}</var>
-<arg>css=a[href*="/article/"]</arg>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns a reference to Playwright [https://playwright.dev/docs/api/class-locator|Locator]
-for all matched elements by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:10.889774" elapsed="0.007708"/>
-</kw>
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:42:10.898733" level="INFO">Clicks the element 'css=a[href*="/article/"] &gt;&gt; nth=0'.</msg>
-<arg>${links}[0]</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:10.897482" elapsed="0.037465"/>
-</kw>
-<kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:42:11.040491" level="INFO">Waited for Element with selector css=.article-page at state visible</msg>
-<arg>css=.article-page</arg>
-<arg>visible</arg>
-<arg>timeout=${TIMEOUT}</arg>
-<tag>PageContent</tag>
-<tag>Wait</tag>
-<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:42:10.934947" elapsed="0.105544"/>
-</kw>
-<kw name="Fill Text" owner="Browser">
-<msg time="2026-06-08T02:42:11.041746" level="INFO">Fills the text 'Comment to delete' in the given field.</msg>
-<arg>css=textarea.form-control</arg>
-<arg>Comment to delete</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:11.040491" elapsed="0.011518"/>
-</kw>
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:42:11.053024" level="INFO">Clicks the element 'css=.btn-primary[type="submit"]'.</msg>
-<arg>css=.btn-primary[type="submit"]</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:11.053024" elapsed="0.042856"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:42:13.097878" level="INFO">Slept 2 seconds.</msg>
-<arg>2s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:42:11.095880" elapsed="2.001998"/>
-</kw>
-<kw name="Get Element Count" owner="Browser">
-<msg time="2026-06-08T02:42:13.102962" level="INFO">${before} = 3</msg>
-<var>${before}</var>
-<arg>css=div.card</arg>
-<tag>Assertion</tag>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns the count of elements found with ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:13.097878" elapsed="0.005084"/>
-</kw>
-<kw name="Should Be True" owner="BuiltIn">
-<arg>${before} &gt;= 1</arg>
-<doc>Fails if the given condition is not true.</doc>
-<status status="PASS" start="2026-06-08T02:42:13.102962" elapsed="0.000000"/>
-</kw>
-<kw name="Get Elements" owner="Browser">
-<msg time="2026-06-08T02:42:13.111667" level="INFO">Found 1 Locators successfully.</msg>
-<msg time="2026-06-08T02:42:13.111667" level="INFO">${delete_btns} = ['css=.ion-trash-a &gt;&gt; nth=0']</msg>
-<var>${delete_btns}</var>
-<arg>css=.ion-trash-a</arg>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns a reference to Playwright [https://playwright.dev/docs/api/class-locator|Locator]
-for all matched elements by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:13.104693" elapsed="0.006974"/>
-</kw>
-<kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:42:13.113676" level="INFO">Clicks the element 'css=.ion-trash-a &gt;&gt; nth=0'.</msg>
-<arg>${delete_btns}[0]</arg>
-<tag>PageContent</tag>
-<tag>Setter</tag>
-<doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:13.112936" elapsed="0.014582"/>
-</kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:42:15.128949" level="INFO">Slept 2 seconds.</msg>
-<arg>2s</arg>
-<doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:42:13.127518" elapsed="2.001431"/>
-</kw>
-<kw name="Get Element Count" owner="Browser">
-<msg time="2026-06-08T02:42:15.133635" level="INFO">${after} = 2</msg>
-<var>${after}</var>
-<arg>css=div.card</arg>
-<tag>Assertion</tag>
-<tag>Getter</tag>
-<tag>PageContent</tag>
-<doc>Returns the count of elements found with ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:15.128949" elapsed="0.004686"/>
-</kw>
-<kw name="Should Be True" owner="BuiltIn">
-<arg>${after} &lt; ${before}</arg>
-<doc>Fails if the given condition is not true.</doc>
-<status status="PASS" start="2026-06-08T02:42:15.134637" elapsed="0.000000"/>
-</kw>
-<msg time="2026-06-08T02:42:15.144353" level="INFO">Closing current active page.</msg>
-<msg time="2026-06-08T02:42:15.158638" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<doc>Preconditions: пользователь авторизован, на странице статьи
-есть возможность оставить комментарий
-Test Data: Comment: Comment to delete
-Expected Result: комментарий удалён, количество уменьшилось</doc>
-<status status="PASS" start="2026-06-08T02:42:08.445447" elapsed="6.689190"/>
-</test>
-<test id="s1-t14" name="Тест 33 - Выход из аккаунта" line="248">
-<kw name="Login As Test User" owner="keywords">
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:42:16.168030" level="INFO">Slept 1 second.</msg>
+<msg time="2026-06-08T11:13:35.955703" level="INFO">Slept 1 second.</msg>
 <arg>1s</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:42:15.166620" elapsed="1.001410"/>
+<status status="PASS" start="2026-06-08T11:13:34.954204" elapsed="1.001499"/>
 </kw>
 <kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:42:16.458775" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/login</msg>
+<msg time="2026-06-08T11:13:36.609603" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/login</msg>
 <arg>${BASE_URL}/login</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:42:16.168030" elapsed="0.290745"/>
+<status status="PASS" start="2026-06-08T11:13:35.955703" elapsed="0.653900"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:42:16.587151" level="INFO">Waited for Element with selector css=.auth-page at state visible</msg>
+<msg time="2026-06-08T11:13:36.727871" level="INFO">Waited for Element with selector css=.auth-page at state visible</msg>
 <arg>css=.auth-page</arg>
 <arg>visible</arg>
 <arg>timeout=${TIMEOUT}</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:42:16.458775" elapsed="0.128376"/>
+<status status="PASS" start="2026-06-08T11:13:36.609603" elapsed="0.119278"/>
 </kw>
 <kw name="Fill Text" owner="Browser">
-<msg time="2026-06-08T02:42:16.587151" level="INFO">Fills the text 'test@example.com' in the given field.</msg>
+<msg time="2026-06-08T11:13:36.728881" level="INFO">Fills the text 'test@example.com' in the given field.</msg>
 <arg>css=input[type="email"]</arg>
 <arg>${TEST_EMAIL}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:16.587151" elapsed="0.018369"/>
+<status status="PASS" start="2026-06-08T11:13:36.728881" elapsed="0.015459"/>
 </kw>
 <kw name="Fill Text" owner="Browser">
-<msg time="2026-06-08T02:42:16.606700" level="INFO">Fills the text 'Password123' in the given field.</msg>
+<msg time="2026-06-08T11:13:36.745692" level="INFO">Fills the text 'Password123' in the given field.</msg>
 <arg>css=input[type="password"]</arg>
 <arg>${TEST_PASSWORD}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:16.606163" elapsed="0.009759"/>
+<status status="PASS" start="2026-06-08T11:13:36.744340" elapsed="0.008301"/>
 </kw>
 <kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:42:16.615922" level="INFO">Clicks the element 'css=button[type="submit"]'.</msg>
+<msg time="2026-06-08T11:13:36.755082" level="INFO">Clicks the element 'css=button[type="submit"]'.</msg>
 <arg>css=button[type="submit"]</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:16.615922" elapsed="0.047415"/>
+<status status="PASS" start="2026-06-08T11:13:36.755082" elapsed="0.046361"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:42:16.668333" level="INFO">Waited for Element with selector css=a[href*="/@"] at state visible</msg>
+<msg time="2026-06-08T11:13:36.806642" level="INFO">Waited for Element with selector css=a[href*="/@"] at state visible</msg>
 <arg>css=a[href*="/@"]</arg>
 <arg>visible</arg>
 <arg>timeout=${TIMEOUT}</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:42:16.663337" elapsed="0.004996"/>
+<status status="PASS" start="2026-06-08T11:13:36.801443" elapsed="0.005199"/>
 </kw>
 <doc>Actor: авторизованный пользователь</doc>
-<status status="PASS" start="2026-06-08T02:42:15.166620" elapsed="1.501713"/>
+<status status="PASS" start="2026-06-08T11:13:34.953205" elapsed="1.853437"/>
 </kw>
-<kw name="Open Settings Page" owner="keywords">
+<msg time="2026-06-08T11:13:36.815064" level="INFO">Closing current active page.</msg>
+<msg time="2026-06-08T11:13:36.828000" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
+<doc>Preconditions: в Global Feed есть хотя бы одна статья
+Test Data: нет
+Expected Result: статья открывается, страница статьи загружается</doc>
+<status status="PASS" start="2026-06-08T11:13:31.580918" elapsed="5.226500"/>
+</test>
+<test id="s1-t6" name="Тест 17 - Переход на страницу редактирования статьи" line="101">
+<kw name="Open New Article Page" owner="keywords" type="SETUP">
 <kw name="New Page" owner="Browser">
-<msg time="2026-06-08T02:42:16.964304" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/settings</msg>
-<arg>${BASE_URL}/settings</arg>
+<msg time="2026-06-08T11:13:37.122337" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/editor</msg>
+<arg>${BASE_URL}/editor</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Open a new Page.</doc>
-<status status="PASS" start="2026-06-08T02:42:16.669810" elapsed="0.294494"/>
+<status status="PASS" start="2026-06-08T11:13:36.836615" elapsed="0.285722"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:42:17.089321" level="INFO">Waited for Element with selector css=.settings-page at state visible</msg>
-<arg>css=.settings-page</arg>
+<msg time="2026-06-08T11:13:37.245196" level="INFO">Waited for Element with selector css=input[placeholder="Article Title"] at state visible</msg>
+<arg>css=input[placeholder="Article Title"]</arg>
 <arg>visible</arg>
 <arg>timeout=${TIMEOUT}</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:42:16.964304" elapsed="0.126018"/>
+<status status="PASS" start="2026-06-08T11:13:37.122337" elapsed="0.122859"/>
 </kw>
-<doc>Task: Открыть страницу настроек профиля</doc>
-<status status="PASS" start="2026-06-08T02:42:16.668333" elapsed="0.421989"/>
+<doc>Task: Открыть страницу создания статьи</doc>
+<status status="PASS" start="2026-06-08T11:13:36.835616" elapsed="0.409580"/>
 </kw>
-<kw name="Logout" owner="keywords">
+<kw name="Fill Article Form" owner="keywords">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:37.247196" level="INFO">Fills the text 'Edit Test Article' in the given field.</msg>
+<arg>css=input[placeholder="Article Title"]</arg>
+<arg>${title}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:37.246197" elapsed="0.015387"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:37.261584" level="INFO">Fills the text 'Edit test description' in the given field.</msg>
+<arg>css=input[placeholder="What's this article about?"]</arg>
+<arg>${description}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:37.261584" elapsed="0.010077"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:37.271661" level="INFO">Fills the text 'Edit test body' in the given field.</msg>
+<arg>css=textarea[placeholder="Write your article (in markdown)"]</arg>
+<arg>${body}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:37.271661" elapsed="0.002959"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:37.274620" level="INFO">Fills the text 'edittag' in the given field.</msg>
+<arg>css=input[placeholder="Enter tags"]</arg>
+<arg>${tags}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:37.274620" elapsed="0.020803"/>
+</kw>
+<kw name="Keyboard Key" owner="Browser">
+<arg>press</arg>
+<arg>Enter</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Press a keyboard key on the virtual keyboard or set a key up or down.</doc>
+<status status="PASS" start="2026-06-08T11:13:37.295423" elapsed="0.006630"/>
+</kw>
+<arg>Edit Test Article</arg>
+<arg>Edit test description</arg>
+<arg>Edit test body</arg>
+<arg>edittag</arg>
+<doc>Task: Заполнить форму создания статьи</doc>
+<status status="PASS" start="2026-06-08T11:13:37.246197" elapsed="0.056871"/>
+</kw>
+<kw name="Publish Article" owner="keywords">
 <kw name="Click" owner="Browser">
-<msg time="2026-06-08T02:42:17.091323" level="INFO">Clicks the element 'css=button.btn-outline-danger'.</msg>
-<arg>css=button.btn-outline-danger</arg>
+<msg time="2026-06-08T11:13:37.304054" level="INFO">Clicks the element 'css=button[type="button"]'.</msg>
+<arg>css=button[type="button"]</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2026-06-08T02:42:17.091323" elapsed="0.029657"/>
+<status status="PASS" start="2026-06-08T11:13:37.304054" elapsed="0.047630"/>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2026-06-08T02:42:19.122276" level="INFO">Slept 2 seconds.</msg>
+<msg time="2026-06-08T11:13:39.353011" level="INFO">Slept 2 seconds.</msg>
 <arg>2s</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-06-08T02:42:17.120980" elapsed="2.001296"/>
+<status status="PASS" start="2026-06-08T11:13:37.352683" elapsed="2.000328"/>
 </kw>
-<doc>Task: Выйти из аккаунта</doc>
-<status status="PASS" start="2026-06-08T02:42:17.090322" elapsed="2.031954"/>
+<doc>Task: Опубликовать статью</doc>
+<status status="PASS" start="2026-06-08T11:13:37.303068" elapsed="2.049943"/>
 </kw>
-<kw name="User Should Be Logged Out" owner="keywords">
+<kw name="Article Should Be Published" owner="keywords">
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2026-06-08T02:42:19.130284" level="INFO">Waited for Element with selector text=Sign in at state visible</msg>
-<arg>text=Sign in</arg>
+<msg time="2026-06-08T11:13:39.360529" level="INFO">Waited for Element with selector css=.article-page at state visible</msg>
+<arg>css=.article-page</arg>
 <arg>visible</arg>
 <arg>timeout=${TIMEOUT}</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2026-06-08T02:42:19.123285" elapsed="0.006999"/>
+<status status="PASS" start="2026-06-08T11:13:39.354022" elapsed="0.006507"/>
 </kw>
-<kw name="Get Element" owner="Browser">
-<msg time="2026-06-08T02:42:19.137297" level="INFO">Locator found successfully.</msg>
-<arg>text=Sign up</arg>
+<doc>Question: статья успешно опубликована?</doc>
+<status status="PASS" start="2026-06-08T11:13:39.353011" elapsed="0.007518"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-06-08T11:13:39.361887" level="INFO">Clicks the element 'css=.btn-outline-secondary'.</msg>
+<arg>css=.btn-outline-secondary</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:39.360529" elapsed="0.049498"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-06-08T11:13:39.417251" level="INFO">Waited for Element with selector css=.editor-page at state visible</msg>
+<arg>css=.editor-page</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-06-08T11:13:39.411111" elapsed="0.006140"/>
+</kw>
+<msg time="2026-06-08T11:13:39.426866" level="INFO">Closing current active page.</msg>
+<msg time="2026-06-08T11:13:39.439711" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
+<doc>Preconditions: пользователь авторизован, статья создана
+Test Data: нет
+Expected Result: открылась страница редактора с данными статьи</doc>
+<status status="PASS" start="2026-06-08T11:13:36.829591" elapsed="2.588660"/>
+</test>
+<test id="s1-t7" name="Тест 18 - Добавление комментария к статье" line="119">
+<kw name="New Page" owner="Browser" type="SETUP">
+<msg time="2026-06-08T11:13:39.725337" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-06-08T11:13:39.447662" elapsed="0.277675"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-06-08T11:13:39.859607" level="INFO">Waited for Element with selector css=.feed-toggle at state visible</msg>
+<arg>css=.feed-toggle</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-06-08T11:13:39.725337" elapsed="0.135337"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-06-08T11:13:39.860674" level="INFO">Clicks the element 'text=Global Feed'.</msg>
+<arg>text=Global Feed</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:39.860674" elapsed="0.050608"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-08T11:13:41.912427" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-08T11:13:39.911282" elapsed="2.001145"/>
+</kw>
+<kw name="Get Element Count" owner="Browser">
+<arg>css=.article-preview</arg>
+<arg>&gt;</arg>
+<arg>0</arg>
+<tag>Assertion</tag>
 <tag>Getter</tag>
 <tag>PageContent</tag>
-<doc>Returns a reference to a Playwright [https://playwright.dev/docs/api/class-locator|Locator].</doc>
-<status status="PASS" start="2026-06-08T02:42:19.131287" elapsed="0.007010"/>
+<doc>Returns the count of elements found with ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:41.912427" elapsed="0.005876"/>
 </kw>
-<doc>Проверить, что пользователь вышел — видны кнопки Sign in и Sign up</doc>
-<status status="PASS" start="2026-06-08T02:42:19.123285" elapsed="0.015012"/>
+<kw name="Get Elements" owner="Browser">
+<msg time="2026-06-08T11:13:41.927693" level="INFO">Found 10 Locators successfully.</msg>
+<msg time="2026-06-08T11:13:41.927693" level="INFO">${links} = ['css=a[href*="/article/"] &gt;&gt; nth=0', 'css=a[href*="/article/"] &gt;&gt; nth=1', 'css=a[href*="/article/"] &gt;&gt; nth=2', 'css=a[href*="/article/"] &gt;&gt; nth=3', 'css=a[href*="/article/"] &gt;&gt; nth=4', 'css=a[href*="...</msg>
+<var>${links}</var>
+<arg>css=a[href*="/article/"]</arg>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns a reference to Playwright [https://playwright.dev/docs/api/class-locator|Locator]
+for all matched elements by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:41.918303" elapsed="0.009390"/>
 </kw>
-<msg time="2026-06-08T02:42:19.159884" level="INFO">Successfully changed active page: page=25602fd2-dc76-4971-97e1-a8751b2966e2</msg>
-<msg time="2026-06-08T02:42:19.172097" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<msg time="2026-06-08T02:42:19.176900" level="INFO">Returned active page id</msg>
-<msg time="2026-06-08T02:42:19.179670" level="INFO">Closing current active page.</msg>
-<msg time="2026-06-08T02:42:19.191564" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
-<doc>Preconditions: пользователь авторизован, открыта страница настроек
+<kw name="Click" owner="Browser">
+<msg time="2026-06-08T11:13:41.927693" level="INFO">Clicks the element 'css=a[href*="/article/"] &gt;&gt; nth=0'.</msg>
+<arg>${links}[0]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:41.927693" elapsed="0.024642"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-06-08T11:13:42.048271" level="INFO">Waited for Element with selector css=.article-page at state visible</msg>
+<arg>css=.article-page</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-06-08T11:13:41.952335" elapsed="0.095936"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:42.048271" level="INFO">Fills the text 'This is a test comment' in the given field.</msg>
+<arg>css=textarea.form-control</arg>
+<arg>This is a test comment</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:42.048271" elapsed="0.019312"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-06-08T11:13:42.068403" level="INFO">Clicks the element 'css=.btn-primary[type="submit"]'.</msg>
+<arg>css=.btn-primary[type="submit"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:42.068081" elapsed="4.049697"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-08T11:13:48.119255" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-08T11:13:46.118822" elapsed="2.000433"/>
+</kw>
+<kw name="Get Element Count" owner="Browser">
+<arg>css=div.card</arg>
+<arg>&gt;=</arg>
+<arg>1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the count of elements found with ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:48.119255" elapsed="0.004611"/>
+</kw>
+<msg time="2026-06-08T11:13:48.132844" level="INFO">Closing current active page.</msg>
+<msg time="2026-06-08T11:13:48.146118" level="INFO">Successfully closed Page with runBeforeUnload false</msg>
+<doc>Preconditions: пользователь авторизован, статья существует в Global Feed
+Test Data: Comment: This is a test comment
+Expected Result: комментарий добавлен и отображается на странице</doc>
+<status status="PASS" start="2026-06-08T11:13:39.441200" elapsed="8.682666"/>
+</test>
+<test id="s1-t8" name="Тест 19 - Страница редактора доступна только авторизованным" line="139">
+<kw name="Open Without Authorization" owner="keywords" type="SETUP">
+<kw name="New Context" owner="Browser">
+<msg time="2026-06-08T11:13:48.153834" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-06-08T11:13:48.161229" level="INFO">Successfully created context. </msg>
+<msg time="2026-06-08T11:13:48.161229" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-06-08T11:13:48.152831" elapsed="0.008398"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-06-08T11:13:48.944386" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-06-08T11:13:48.161229" elapsed="0.784159"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-06-08T11:13:48.981724" level="INFO">Waited for Element with selector css=.navbar at state visible</msg>
+<arg>css=.navbar</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-06-08T11:13:48.945388" elapsed="0.037337"/>
+</kw>
+<doc>Task: Очистить cookies и открыть главную без авторизации</doc>
+<status status="PASS" start="2026-06-08T11:13:48.152831" elapsed="0.829894"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-06-08T11:13:49.289847" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/editor</msg>
+<arg>${BASE_URL}/editor</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-06-08T11:13:48.982725" elapsed="0.307122"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-06-08T11:13:49.320942" level="INFO">Waited for Element with selector css=.editor-page at state visible</msg>
+<arg>css=.editor-page</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-06-08T11:13:49.289847" elapsed="0.031095"/>
+</kw>
+<kw name="Get Element Count" owner="Browser">
+<arg>css=a[href="/settings"]</arg>
+<arg>==</arg>
+<arg>0</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the count of elements found with ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:49.320942" elapsed="0.005748"/>
+</kw>
+<kw name="Login As Test User" owner="keywords" type="TEARDOWN">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-08T11:13:50.328010" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-08T11:13:49.327701" elapsed="1.000309"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-06-08T11:13:50.628732" level="INFO">Successfully initialized new page object and opened url: http://localhost:4100/login</msg>
+<arg>${BASE_URL}/login</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-06-08T11:13:50.328010" elapsed="0.300722"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-06-08T11:13:50.648708" level="INFO">Waited for Element with selector css=.auth-page at state visible</msg>
+<arg>css=.auth-page</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-06-08T11:13:50.629744" elapsed="0.018964"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:50.649709" level="INFO">Fills the text 'test@example.com' in the given field.</msg>
+<arg>css=input[type="email"]</arg>
+<arg>${TEST_EMAIL}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:50.649709" elapsed="0.015526"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-06-08T11:13:50.666235" level="INFO">Fills the text 'Password123' in the given field.</msg>
+<arg>css=input[type="password"]</arg>
+<arg>${TEST_PASSWORD}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:50.666235" elapsed="0.011549"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-06-08T11:13:50.678784" level="INFO">Clicks the element 'css=button[type="submit"]'.</msg>
+<arg>css=button[type="submit"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-06-08T11:13:50.678784" elapsed="1.038954"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-06-08T11:13:51.915729" level="INFO">Waited for Element with selector css=a[href*="/@"] at state visible</msg>
+<arg>css=a[href*="/@"]</arg>
+<arg>visible</arg>
+<arg>timeout=${TIMEOUT}</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-06-08T11:13:51.717738" elapsed="0.197991"/>
+</kw>
+<doc>Actor: авторизованный пользователь</doc>
+<status status="PASS" start="2026-06-08T11:13:49.326690" elapsed="2.589039"/>
+</kw>
+<msg time="2026-06-08T11:13:51.923096" level="INFO">Switching context to context=6f780623-2633-4925-94a1-077e828864a1 in CURRENT</msg>
+<msg time="2026-06-08T11:13:51.939730" level="INFO">Successfully changed active context: context=6f780623-2633-4925-94a1-077e828864a1</msg>
+<msg time="2026-06-08T11:13:51.966338" level="INFO">Successfully closed Context</msg>
+<doc>Preconditions: пользователь НЕ авторизован
 Test Data: нет
-Expected Result: пользователь вышел из системы,
-отображаются кнопки Sign in и Sign up</doc>
-<status status="PASS" start="2026-06-08T02:42:15.159842" elapsed="3.978455"/>
+Expected Result: на странице редактора нет кнопок
+авторизованного пользователя (New Post, Settings)</doc>
+<status status="PASS" start="2026-06-08T11:13:48.146118" elapsed="3.769611"/>
 </test>
 <kw name="Close Browser" owner="Browser" type="TEARDOWN">
-<msg time="2026-06-08T02:42:19.395670" level="INFO">Closed browser</msg>
+<msg time="2026-06-08T11:13:52.195903" level="INFO">Closed browser</msg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-06-08T02:42:19.191564" elapsed="0.204106"/>
+<status status="PASS" start="2026-06-08T11:13:51.968343" elapsed="0.227560"/>
 </kw>
-<status status="PASS" start="2026-06-08T02:41:26.617729" elapsed="52.777941"/>
+<status status="PASS" start="2026-06-08T11:13:16.486352" elapsed="35.709551"/>
 </suite>
 <statistics>
 <total>
-<stat pass="14" fail="0" skip="0">All Tests</stat>
+<stat pass="8" fail="0" skip="0">All Tests</stat>
 </total>
 <tag>
 </tag>
 <suite>
-<stat name="Profile Test" id="s1" pass="14" fail="0" skip="0">Profile Test</stat>
+<stat name="Article Test" id="s1" pass="8" fail="0" skip="0">Article Test</stat>
 </suite>
 </statistics>
 <errors>
