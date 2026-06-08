@@ -19,8 +19,8 @@ ${TEST_PASSWORD}    Password123
     ...    Test Data: нет
     ...    Expected Result: страница /settings открывается,
     ...    отображается заголовок Your Settings
+    [Setup]    Open Settings Page
 
-    Open Settings Page
     Wait For Elements State
     ...    css=h1.text-xs-center    visible    timeout=${TIMEOUT}
     Get Text    css=h1.text-xs-center    ==    Your Settings
@@ -30,9 +30,9 @@ ${TEST_PASSWORD}    Password123
     ...    Preconditions: пользователь авторизован, открыта страница настроек
     ...    Test Data: Bio: Automated test bio
     ...    Expected Result: настройки сохранены, редирект на профиль
+    [Setup]    Open Settings Page
     [Teardown]    Open Settings Page
 
-    Open Settings Page
     Update Profile Field
     ...    css=textarea[placeholder="Short bio about you"]
     ...    Automated test bio
@@ -44,9 +44,9 @@ ${TEST_PASSWORD}    Password123
     ...    Preconditions: пользователь авторизован, открыта страница настроек
     ...    Test Data: Username: testuser
     ...    Expected Result: настройки сохранены, редирект на профиль
+    [Setup]    Open Settings Page
     [Teardown]    Open Settings Page
 
-    Open Settings Page
     Update Profile Field
     ...    css=input[placeholder="Username"]
     ...    testuser
@@ -58,9 +58,9 @@ ${TEST_PASSWORD}    Password123
     ...    Preconditions: пользователь авторизован, открыта страница настроек
     ...    Test Data: URL: https://i.pravatar.cc/150
     ...    Expected Result: настройки сохранены, редирект на профиль
+    [Setup]    Open Settings Page
     [Teardown]    Open Settings Page
 
-    Open Settings Page
     Update Profile Field
     ...    css=input[placeholder="URL of profile picture"]
     ...    https://i.pravatar.cc/150
@@ -73,6 +73,7 @@ ${TEST_PASSWORD}    Password123
     ...    Test Data: нет
     ...    Expected Result: на странице настроек отсутствуют
     ...    элементы авторизованного пользователя
+    [Teardown]    Login As Test User
 
     New Context
     New Page    ${BASE_URL}/settings
@@ -81,14 +82,15 @@ ${TEST_PASSWORD}    Password123
     Get Element Count    css=a[href*="/@"]    ==    0
     Close Context
 
+
 Тест 25 - Открытие страницы профиля пользователя
     [Documentation]
     ...    Preconditions: пользователь авторизован
     ...    Test Data: нет
     ...    Expected Result: страница профиля открывается,
     ...    отображается имя пользователя testuser
+    [Setup]    New Page    ${BASE_URL}/@testuser
 
-    New Page    ${BASE_URL}/@testuser
     Wait For Elements State
     ...    css=.profile-page    visible    timeout=${TIMEOUT}
     Get Element    css=.user-info h4
@@ -99,8 +101,8 @@ ${TEST_PASSWORD}    Password123
     ...    Test Data: нет
     ...    Expected Result: на странице профиля отображается имя пользователя,
     ...    вкладка My Articles активна и содержит статьи пользователя
+    [Setup]    New Page    ${BASE_URL}/@testuser
 
-    New Page    ${BASE_URL}/@testuser
     Wait For Elements State
     ...    css=.profile-page    visible    timeout=${TIMEOUT}
     Get Text    css=.user-info h4    ==    testuser
@@ -115,15 +117,15 @@ ${TEST_PASSWORD}    Password123
     ...    Test Data: нет
     ...    Expected Result: статья добавлена в избранное, отображается
     ...    во вкладке Favorited Articles на странице профиля
+    [Setup]    New Page    ${BASE_URL}
 
-    New Page    ${BASE_URL}
     Wait For Elements State    css=.feed-toggle    visible    timeout=${TIMEOUT}
     Click    text=Global Feed
     Sleep    2s
     ${favbtns}=    Get Elements    css=.btn-outline-primary
     Click    ${favbtns}[0]
     Sleep    2s
-    New Page    ${BASE_URL}/@testuser
+    Go To    ${BASE_URL}/@testuser
     Wait For Elements State
     ...    css=.profile-page    visible    timeout=${TIMEOUT}
     Click    text=Favorited Articles
@@ -136,9 +138,9 @@ ${TEST_PASSWORD}    Password123
     ...    Test Data: Bio: Updated bio text, Username: testuser
     ...    Expected Result: все поля обновлены, настройки сохранены,
     ...    редирект на профиль, имя пользователя совпадает с введённым
+    [Setup]    Open Settings Page
     [Teardown]    Open Settings Page
 
-    Open Settings Page
     Update Profile Field
     ...    css=textarea[placeholder="Short bio about you"]
     ...    Updated bio text for test
@@ -161,8 +163,8 @@ ${TEST_PASSWORD}    Password123
     ...    Test Data: нет
     ...    Expected Result: после нажатия кнопки избранного счётчик
     ...    лайков у статьи увеличивается на 1
+    [Setup]    New Page    ${BASE_URL}
 
-    New Page    ${BASE_URL}
     Wait For Elements State    css=.feed-toggle    visible    timeout=${TIMEOUT}
     Click    text=Global Feed
     Sleep    2s
@@ -181,8 +183,8 @@ ${TEST_PASSWORD}    Password123
     ...    Test Data: нет
     ...    Expected Result: после клика на имя автора открывается страница
     ...    профиля этого автора, отображается его имя и вкладки My Articles
+    [Setup]    New Page    ${BASE_URL}
 
-    New Page    ${BASE_URL}
     Wait For Elements State    css=.feed-toggle    visible    timeout=${TIMEOUT}
     Click    text=Global Feed
     Sleep    2s
@@ -206,8 +208,8 @@ ${TEST_PASSWORD}    Password123
     ...    Test Data: нет
     ...    Expected Result: на странице чужой статьи отсутствуют
     ...    кнопки Edit Article и Delete Article
+    [Setup]    New Page    ${BASE_URL}
 
-    New Page    ${BASE_URL}
     Wait For Elements State    css=.feed-toggle    visible    timeout=${TIMEOUT}
     Click    text=Global Feed
     Sleep    2s
@@ -225,8 +227,8 @@ ${TEST_PASSWORD}    Password123
     ...    есть возможность оставить комментарий
     ...    Test Data: Comment: Comment to delete
     ...    Expected Result: комментарий удалён, количество уменьшилось
+    [Setup]    New Page    ${BASE_URL}
 
-    New Page    ${BASE_URL}
     Wait For Elements State    css=.feed-toggle    visible    timeout=${TIMEOUT}
     Click    text=Global Feed
     Sleep    2s
@@ -251,8 +253,7 @@ ${TEST_PASSWORD}    Password123
     ...    Test Data: нет
     ...    Expected Result: пользователь вышел из системы,
     ...    отображаются кнопки Sign in и Sign up
+    [Setup]    Open Settings Page
 
-    Login As Test User
-    Open Settings Page
     Logout
     User Should Be Logged Out

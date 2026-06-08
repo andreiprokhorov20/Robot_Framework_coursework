@@ -94,6 +94,12 @@ Save Settings
     Click    css=button[type="submit"]
     Sleep    2s
 
+Open Without Authorization
+    [Documentation]    Task: Очистить cookies и открыть главную без авторизации
+    New Context
+    New Page    ${BASE_URL}
+    Wait For Elements State    css=.navbar    visible    timeout=${TIMEOUT}
+
 Logout
     [Documentation]    Task: Выйти из аккаунта
     Click    css=button.btn-outline-danger

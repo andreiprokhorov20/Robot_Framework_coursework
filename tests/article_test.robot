@@ -2,7 +2,9 @@
 Resource    ../resources/common.robot
 Resource    ../resources/keywords.robot
 
-Suite Setup       New Browser    ${BROWSER}    headless=False
+Suite Setup    Run Keywords
+...           New Browser    ${BROWSER}    headless=False
+...    AND    Login As Test User
 Suite Teardown    Close Browser
 
 *** Variables ***
@@ -21,9 +23,8 @@ ${ARTICLE_TAGS}         testtag
     ...    Test Data: Title: Test Article Title, Description: Test article description
     ...    Body: This is the body of the test article, Tags: testtag
     ...    Expected Result: статья создана, открылась страница статьи
+    [Setup]    Open New Article Page
 
-    Login As Test User
-    Open New Article Page
     Fill Article Form
     ...    ${ARTICLE_TITLE}
     ...    ${ARTICLE_DESC}
@@ -37,9 +38,8 @@ ${ARTICLE_TAGS}         testtag
     ...    Preconditions: статья Test Article Title уже создана
     ...    Test Data: нет
     ...    Expected Result: статья отображается в Global Feed на главной странице
+    [Setup]    Open New Article Page
 
-    Login As Test User
-    Open New Article Page
     Fill Article Form
     ...    Feed Test Article
     ...    Feed test description
@@ -53,9 +53,8 @@ ${ARTICLE_TAGS}         testtag
     ...    Preconditions: пользователь авторизован
     ...    Test Data: Title: пусто, остальные поля заполнены
     ...    Expected Result: статья не создана, остаёмся на странице редактора
+    [Setup]    Open New Article Page
 
-    Login As Test User
-    Open New Article Page
     Fill Article Form
     ...    ${EMPTY}
     ...    ${ARTICLE_DESC}
@@ -69,9 +68,8 @@ ${ARTICLE_TAGS}         testtag
     ...    Preconditions: пользователь авторизован
     ...    Test Data: Body: пусто, остальные поля заполнены
     ...    Expected Result: статья не создана, остаёмся на странице редактора
+    [Setup]    Open New Article Page
 
-    Login As Test User
-    Open New Article Page
     Fill Article Form
     ...    ${ARTICLE_TITLE} Empty Body
     ...    ${ARTICLE_DESC}
@@ -85,22 +83,28 @@ ${ARTICLE_TAGS}         testtag
     ...    Preconditions: в Global Feed есть хотя бы одна статья
     ...    Test Data: нет
     ...    Expected Result: статья открывается, страница статьи загружается
+    [Setup]    Open Without Authorization
+    [Teardown]    Login As Test User
 
     New Page    ${BASE_URL}
     Wait For Elements State
-    ...    css=.article-preview    visible    timeout=${TIMEOUT}
-    Click    css=.article-preview:first-child a.preview-link
+    ...    css=.feed-toggle    visible    timeout=${TIMEOUT}
+    Click    text=Global Feed
+    Sleep    2s
+    Get Element Count    css=.article-preview    >=    1
+    ${links}=    Get Elements    css=a[href*="/article/"]
+    Click    ${links}[0]
     Wait For Elements State
     ...    css=.article-page    visible    timeout=${TIMEOUT}
-
+    Close Context
+    
 Тест 17 - Переход на страницу редактирования статьи
     [Documentation]
     ...    Preconditions: пользователь авторизован, статья создана
     ...    Test Data: нет
     ...    Expected Result: открылась страница редактора с данными статьи
+    [Setup]    Open New Article Page
 
-    Login As Test User
-    Open New Article Page
     Fill Article Form
     ...    Edit Test Article
     ...    Edit test description
@@ -117,10 +121,8 @@ ${ARTICLE_TAGS}         testtag
     ...    Preconditions: пользователь авторизован, статья существует в Global Feed
     ...    Test Data: Comment: This is a test comment
     ...    Expected Result: комментарий добавлен и отображается на странице
+    [Setup]    New Page    ${BASE_URL}
 
-    Login As Test User
-    Sleep    2s
-    New Page    ${BASE_URL}
     Wait For Elements State
     ...    css=.feed-toggle    visible    timeout=${TIMEOUT}
     Click    text=Global Feed
@@ -140,6 +142,8 @@ ${ARTICLE_TAGS}         testtag
     ...    Test Data: нет
     ...    Expected Result: на странице редактора нет кнопок
     ...    авторизованного пользователя (New Post, Settings)
+    [Setup]    Open Without Authorization
+    [Teardown]    Login As Test User
 
     New Page    ${BASE_URL}/editor
     Wait For Elements State
